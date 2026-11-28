@@ -24,15 +24,15 @@ This is the second year of the firm's existence. Your character has already done
 
 Your playbook is your class. It gives you starting action dots, a list of special abilities to choose from, and a set of contacts (friends and rivals). You can take abilities from other playbooks later.
 
-| Playbook | D&D analogue | Best for someone who wants to… |
+| Playbook *(tap for its free sheet)* | D&D analogue | Best for someone who wants to… |
 |---|---|---|
-| **Hound** | Ranger | Track targets, shoot precisely, operate tactically. |
-| **Whisper** | Warlock / Wizard | Interact directly with the supernatural — Resonance (the faint signature supernatural things give off), entities, occult objects. |
-| **Cutter** | Fighter / Barbarian | Be the physical threat in the room. *Note: Blades isn't HP attrition — pick Cutter because you like being the danger, not because you want to tank.* |
-| **Lurk** | Rogue | Move unseen, bypass security, attack from hiding. |
-| **Slide** | Bard / Face | Lie convincingly, manipulate officials, work social angles. |
-| **Spider** | Mastermind / Inquisitive | Plan, read people, run schemes from a step back. **Strong choice for one player at the table — Spiders give the crew structure.** |
-| **Leech** | Artificer | Tinker with gear, handle extractions and field surgery, improvise technical solutions. **Excellent fit for the Containment Suite** (the crew's hidden lab behind the bookshop). |
+| **[Hound](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Hound.pdf)** | Ranger | Track targets, shoot precisely, operate tactically. |
+| **[Whisper](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Whisper.pdf)** | Warlock / Wizard | Interact directly with the supernatural — Resonance (the faint signature supernatural things give off), entities, occult objects. |
+| **[Cutter](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Cutter.pdf)** | Fighter / Barbarian | Be the physical threat in the room. *Note: Blades isn't HP attrition — pick Cutter because you like being the danger, not because you want to tank.* |
+| **[Lurk](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Lurk.pdf)** | Rogue | Move unseen, bypass security, attack from hiding. |
+| **[Slide](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Slide.pdf)** | Bard / Face | Lie convincingly, manipulate officials, work social angles. |
+| **[Spider](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Spider.pdf)** | Mastermind / Inquisitive | Plan, read people, run schemes from a step back. **Strong choice for one player at the table — Spiders give the crew structure.** |
+| **[Leech](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Leech.pdf)** | Artificer | Tinker with gear, handle extractions and field surgery, improvise technical solutions. **Excellent fit for the Containment Suite** (the crew's hidden lab behind the bookshop). |
 
 **Every playbook starts with 3 dots already filled in:** Cutter — Skirmish 2, Command 1 · Hound — Hunt 2, Survey 1 · Leech — Tinker 2, Wreck 1 · Lurk — Prowl 2, Finesse 1 · Slide — Sway 2, Consort 1 · Spider — Consort 2, Study 1 · Whisper — Attune 2, Study 1. *(Check against your playbook sheet if you have one.)*
 
@@ -90,7 +90,7 @@ Rules of thumb:
 
 Your playbook lists contacts. **Pick one as a Close Friend** (someone who'll help you, with strings) and **one as a Rival** (someone who creates friction, with leverage).
 
-Both will appear in play within the first three sessions. Tell the GM:
+Both will appear in play early in the campaign. Tell the GM:
 
 - Your Friend's name and one sentence on why this person owes you, or you owe them.
 - Your Rival's name and one sentence on why the friction.

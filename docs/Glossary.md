@@ -10,7 +10,7 @@
 - **Trauma** — what happens when you hit 9 Stress. Permanent, and it makes your character more interesting.
 - **Resistance** — you can resist a consequence. Roll, and the higher the die the cheaper it is. A 6 is free.
 - **Flashback** — say you prepared something earlier. Costs 0–2 Stress.
-- **Devil's Bargain** — the GM offers +1 die in exchange for a complication.
+- **Devil's Bargain** — the GM or any player offers +1 die in exchange for a complication that happens anyway.
 - **Engagement roll** — the first roll of a job; it decides how the job starts.
 - **Score** — a job. **Downtime** — what you do between jobs. **Entanglement** — a problem that finds you after a job.
 - **Playbook** — your character type. **Vice** — the unhealthy thing you do to clear Stress.

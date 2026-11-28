@@ -9,7 +9,7 @@ It is built with **MkDocs Material** and republished automatically by GitHub Act
 1. **Edit or add Markdown** in `docs/`.
 2. **Links:** use normal Markdown links — `[Text](Page-Name.md)` — **not** `[[wiki links]]`.
 3. **New page?** Add it to `nav:` in `mkdocs.yml` (recaps go under *The Campaign*).
-4. **Images:** put them in `docs/assets/` (resize to ~1400 px wide, JPEG) and reference them with `../assets/name.jpg` from a page, or the `.portrait` / `.figure` CSS classes.
+4. **Images:** put them in `docs/assets/` (resize to ~1400 px wide, JPEG). In **Markdown** use `![Alt](assets/name.jpg){ .figure }` (paths are relative to `docs/`; `../assets/` fails the strict build). In **raw HTML** (`<img>`, `<audio>`, the `.track` rows) use `src="../assets/name.jpg"`, because each page is built into its own folder.
 5. **Preview locally (optional):**
    ```
    pip install "mkdocs>=1.6,<2" mkdocs-material
@@ -19,9 +19,11 @@ It is built with **MkDocs Material** and republished automatically by GitHub Act
 6. **Commit and push** to `main`. The site updates itself. Check the *Actions* tab if it doesn't.
 
 ## After every session
-- Add `docs/Session-NN-Recap.md`, add it to `nav:`, and link it from `docs/Session-Recaps.md`.
-- Add Anchor decisions to `docs/The-Anchor-Ledger.md` and newly met people to `docs/Known-Contacts.md`.
-- Update `docs/Our-Lair.md` only if the lair changed.
+The full steps (and the spoiler check) live in the private campaign repo's `00-Canon/Wiki-Update-Protocol.md`. In short:
+- Add `docs/Session-NN-Recap.md` with its banner image, add it to `nav:` (newest first, title in double quotes), and link it from `docs/Session-Recaps.md`.
+- Add Anchor decisions (newest first, with a picture card) to `docs/The-Anchor-Ledger.md` and newly met people to `docs/Known-Contacts.md`.
+- Add the session's tracks to `docs/Soundtrack.md` (with the campaign repo's `docs/tools/wiki_soundtrack.py`) and replace `docs/assets/map-city.jpg` if a newer map was shown.
+- Update `docs/The-Crew.md` and `docs/Our-Lair.md` only if the crew or the lair changed.
 
 ## The Home page evolves as the campaign is played
 - **Before Session 1:** Home is onboarding (three "Start here" cards). Leave it.

@@ -180,10 +180,16 @@
 .md-typeset .track { display: flex; align-items: center; gap: 1rem; margin: 1rem 0; }
 .md-typeset .track img { width: 96px; height: 96px; border-radius: 6px; flex: none; }
 .md-typeset .track audio { width: min(100%, 22rem); margin-top: .35rem; }
-.md-typeset .track > div { min-width: 0; flex: 1; }
+.md-typeset .track > div:not(.track__nocover) { min-width: 0; flex: 1; }
 
 /* Anchor Ledger: cards of each Anchor the crew has handled */
 .md-typeset .anchor-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
 .md-typeset .anchor-cards figure { margin: 0; }
 .md-typeset .anchor-cards img { width: 100%; border-radius: 6px; }
 .md-typeset .anchor-cards figcaption { font-size: .75rem; }
+.md-typeset .track__nocover { width: 96px; height: 96px; border-radius: 6px; border: 1px dashed var(--se-line); background: var(--se-panel); flex: none; }
+@media (max-width: 600px) {
+  .md-typeset .track { gap: .7rem; }
+  .md-typeset .track img, .md-typeset .track__nocover { width: 56px; height: 56px; }
+  .md-typeset .track audio { width: 100%; }
+}

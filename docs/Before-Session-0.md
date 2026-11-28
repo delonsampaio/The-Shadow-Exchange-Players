@@ -29,7 +29,7 @@
 4. Starting special ability:
 5. Close Friend (name + 1 sentence):
 6. Rival (name + 1 sentence):
-7. Cursed Heirloom (the object):
+7. Cursed Heirloom (the object, where it came from, why you should have left it behind):
 8. My answer (to one of the three questions in the Guide):
 ```
 

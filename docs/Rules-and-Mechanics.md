@@ -1,6 +1,6 @@
 # Rules & Mechanics
 
-*New to Blades? Read [Quick Start](Quick-Start.md) first — this page is the longer reference. The Quick Start covers dot placement; this page is the longer reference.*
+*New to Blades? Read [Quick Start](Quick-Start.md) first for the one-screen version; the [Character Creation Guide](Character-Creation-Guide.md) covers placing your starting dots. This page is the full reference.*
 
 ---
 
@@ -185,6 +185,23 @@ You don't write out every item before a score. You declare your **Load** before 
 | **Heavy — 6** | 6 items | Slow. Loud. You look like you're going to work. |
 
 During the score, when you need something, you declare you have it and check off a slot. The item was always there — you're deciding now what you brought.
+
+**The firm's standard Hunter's Kit** (what "an item" usually means for us; italic items are free):
+
+| Item | Load | What it is for |
+|---|---|---|
+| Rock salt | 1 | Circles, wards, burning wounds, marking what a thing has touched |
+| Iron nails | 1 | Barriers; things that hate iron; pinning cloth and doors |
+| Silver rune-thread | 1 | Binding and mending Anchors; stitching a ward shut |
+| Thick gloves | 1 | Handling hot, cold or Resonant things |
+| Zip ties | 1 | Restraints; holding a door closed |
+| Thermal blanket | 1 | Keeping cold things cold, shock, hiding a shape |
+| Ministry clipboard and badge | 1 | The cover story, in paper form |
+| Containment jar (small) | 2 | Something you don't want the scanners to find |
+| *The cover story itself* | 0 | |
+| *Instant camera* | 0 | Photograph what you hunted for the Trophy Wall |
+
+Not in the kit: lights (a flare, a lamp or a torch is a Flashback or something you buy) and weapons beyond what your sheet says.
 
 ---
 

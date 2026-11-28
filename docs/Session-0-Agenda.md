@@ -46,11 +46,11 @@ The GM will walk you through:
 - A **lair tour** — the GM describes your workspace as a read-aloud. You know this space already; tonight you see it through the fiction for the first time as a group.
 - **Reputation and hunting grounds** — what is the crew known for? What kind of monster do you have prior history with?
 - **One special crew ability** chosen together from a short list
-- **One additional crew upgrade**
+- **Two crew upgrades**
 
 The GM will present the options and explain what they do.
 
-**Be ready to invent on the spot** (the GM asks one at a time): a nickname the crew gave another PC; the secret coin order that opens the Zoltar machine; a district the firm avoids, and why; which rule on the lair wall you caused; the monster in the newest polaroid; one object on the shelf in your corner; and your Friend, Rival and Heirloom (name, where it came from, why you should have left it behind). The firm already has one crew ability, **Double Bookkeeping** (after a Ministry job, quietly keep one small item off the books); you pick one more. Reputation is one pick from honest, effective, discreet or reckless.
+**We'll also invent a few things together at the table** (no prep needed; the GM asks one at a time): a nickname the crew gave another PC; the secret coin order that opens the Zoltar machine; a district the firm avoids, and why; which rule on the lair wall you caused; the monster in the newest polaroid; one object on the shelf in your corner. The firm already has one crew ability, **Double Bookkeeping** (after a Ministry job, quietly keep one small item off the books); you pick one more. Reputation is one pick from *Ambitious, Brutal, Daring, Honorable, Professional, Savvy, Subtle* or *Strange* (or your own).
 
 ---
 
@@ -86,7 +86,7 @@ Answer honestly. Your answer becomes part of the campaign's operating instructio
 - **The Trial Run uses the Quick Start rules.** Bring what you know; everything else is on the printed cards.
 - The GM will have printed reference cards at the table. Bring your sheet; everything else is provided.
 - **The Co-GM and the TV.** The human GM runs the game and makes every call. The AI Co-GM helps describe places, writes the NPC lines the GM reads, and updates the shared TV with scene images, documents your characters are holding, and public clocks. **Anything on the TV is something your character can see.** (Secrets never go on it.)
-- **Missing a session.** Tell the GM. We'll work around you — your character can be "lost in their Vice" off-camera.
+- **Missing a night.** Tell the GM. Your character is on the job offscreen: you still earn the crew's XP and half of your own triggers (see [House Rules](House-Rules.md)).
 - **Bring your sense of humor.** This campaign is dread *and* laughs — see [What Kind of Game Is This](What-Kind-of-Game.md).
 
 ---

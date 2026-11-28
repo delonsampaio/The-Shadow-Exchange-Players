@@ -16,7 +16,7 @@ title: The Shadow Exchange
 
 [1. Quick Start :material-arrow-right:](Quick-Start.md){ .md-button .md-button--primary }
 [Session 0 checklist](Before-Session-0.md){ .md-button }
-[What happens at Session 0](Session-0-Agenda.md){ .md-button }
+[Session 0 agenda](Session-0-Agenda.md){ .md-button }
 
 </div>
 </div>
