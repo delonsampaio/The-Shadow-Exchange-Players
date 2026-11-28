@@ -3,7 +3,7 @@
 We play *Blades in the Dark* with a few table agreements. If you know the game, this is the whole list.
 
 ## Changes to the rules
-- **Starting crew:** weak hold and 0 Coin (the book starts you strong with 2 Coin). You build up from nothing.
+- **Starting crew:** weak hold and 0 Coin (the book starts you strong with 2 Coin). You build up from nothing. The shop's old bank vault holds up to **8 Coin** (it counts as your first Vault upgrade; a second upgrade raises it to 16).
 - **Heat and Wanted:** exactly as the book. Heat is the track you will see on the TV. At **Heat 9** the crew gains **+1 Wanted level** and Heat clears. Wanted level makes the consequences after a score more serious.
 - **Entanglement:** after every score, as the book says. Heat and Wanted decide how bad. They are usually a cost of doing business, not a punishment.
 - **Resistance:** after a consequence, the Co-GM will ask "You can resist that: want to?" through Session 3; after that, call for it yourself. Commit to the resistance before you roll it.
