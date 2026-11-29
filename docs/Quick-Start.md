@@ -40,7 +40,7 @@ Realize mid-job that you needed a key, a contact, or a disguise? You can say *"I
 
 ## The 12 actions (you say what you do — the GM names the action)
 
-**INSIGHT (thinking):** Hunt (track/shoot a target) · Study (research; read a person or clue) · Survey (spot trouble; case a room) · Tinker (locks, gadgets, field surgery)
+**INSIGHT (thinking):** Hunt (track/shoot a target) · Study (research; read a person or clue) · Survey (spot trouble; case a room) · Tinker (locks, gadgets; treating wounds needs the Leech's *Physicker*)
 
 **PROWESS (body):** Finesse (sleight of hand, driving, precise fighting) · Prowl (sneak, climb, ambush) · Skirmish (brawl up close) · Wreck (smash, breach, chaos)
 
