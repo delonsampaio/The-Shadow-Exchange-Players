@@ -18,11 +18,11 @@ You roll every action and resistance roll. The GM never rolls against you. The G
 - One big reveal per night. A second one waits for next week.
 - A rules question gets a minute. If it can't be settled, the GM rules and we check the book afterwards.
 - We stop at the agreed time. If the evening ends mid-story we stop at a good pausing point and pick up next time.
-- **Nothing is cut:** a story may take two evenings. We stop at a safe pausing point, recap with a "Previously" card next time, and the end-of-story ritual (the fortune card, XP, a few quick questions) happens when the story is done.
+- **Nothing is cut:** a story may take two evenings. We stop at a safe pausing point, recap with a "Previously" card next time, and the end-of-story ritual (the fortune card and XP) happens when the story is done.
 - **If you miss a night:** your character is on the job but offscreen. You still earn the crew's XP and half of your own triggers. Others may only Assist for you.
 
 ## End of night
-XP, then three quick questions: one highlight, one thing you want *more* of, one thing you want *less* of. Your answers shape what we play next.
+XP, and that's it. If something worked or something didn't, tell us any time: during the night or after.
 
 ## If a character dies or a player leaves
 A fallen or retired character's Heirloom goes to the lair's vault. A new character joins through the story (a hunter from the lair's past, or someone asking for work), and the crew's Friends and Rivals carry over. If a player leaves, their character retires on screen or becomes a contact.
