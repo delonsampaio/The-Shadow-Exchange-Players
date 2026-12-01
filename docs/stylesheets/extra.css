@@ -126,6 +126,14 @@
 .md-nav__link--active, .md-nav__item .md-nav__link--active { color: var(--se-amber) !important; }
 .md-nav__link:hover { color: var(--se-blue); }
 
+/* ---------- Left menu: a page's own sections read as a level below the pages ---------- */
+.md-nav--primary .md-nav--secondary { border-left: 2px solid var(--se-amber-dim) !important; margin: .15rem 0 .45rem .6rem; }
+.md-nav--primary .md-nav--secondary .md-nav__link { color: var(--md-default-fg-color--light); font-size: .95em; }
+.md-nav--primary .md-nav--secondary .md-nav .md-nav__link { color: var(--md-default-fg-color--light); font-size: .86em; opacity: .85; }
+.md-nav--primary .md-nav--secondary .md-nav__link:hover { color: var(--se-blue); }
+.md-nav--primary .md-nav--secondary .md-nav__link--active,
+.md-nav--primary .md-nav--secondary .md-nav__link--passed.md-nav__link--active { color: var(--se-amber) !important; }
+
 /* ---------- Portraits: clear floats, tame on phones ---------- */
 .md-typeset img.portrait { float: right; width: 14rem; max-width: 42%; margin: .2rem 0 1rem 1.2rem; border-radius: 10px; border: 1px solid var(--se-line); }
 .md-typeset h2, .md-typeset h3, .md-typeset hr { clear: both; }
