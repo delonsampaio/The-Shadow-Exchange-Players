@@ -1,6 +1,6 @@
 # Rules & Mechanics
 
-*New to Blades? Read [Quick Start](Quick-Start.md) first for the one-screen version; the [Character Creation Guide](Character-Creation-Guide.md) covers placing your starting dots. This page is the full reference.*
+*The full reference. For the one-screen version, see the [Quick Start](Quick-Start.md).*
 
 ---
 

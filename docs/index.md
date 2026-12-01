@@ -61,7 +61,10 @@ title: The Shadow Exchange
 <div class="grid cards" markdown>
 
 - :material-contacts:{ .lg } **[Known Contacts](Known-Contacts.md)** — everyone the firm has met and deals with.
+- :material-cat:{ .lg } **[Around the Shop](Around-the-Shop.md)** — Consequence, Zoltar, and every card he has dropped.
 - :material-home-city:{ .lg } **[Our Lair](Our-Lair.md)** — the bookshop, the building, and what your characters already know.
+- :material-notebook:{ .lg } **[The Hunter's Journal](The-Hunters-Journal.md)** — everything the firm has hunted, and what worked.
+- :material-safe:{ .lg } **[The Vault](The-Vault.md)** — Coin, and what's in the cold drawers and the vault.
 - :material-map:{ .lg } **[Our Map](Our-Map.md)** — Brackwater, and the places you've been.
 - :material-music:{ .lg } **[Soundtrack](Soundtrack.md)** — the music from every session.
 - :material-sword-cross:{ .lg } **[Rules and Mechanics](Rules-and-Mechanics.md)** — the longer reference, all 12 actions.

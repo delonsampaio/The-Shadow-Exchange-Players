@@ -41,3 +41,5 @@
 - **Containment Suite** — the crew's hidden lab and vault behind the bookshop's Zoltar machine.
 - **Cursed Heirloom** — an object your character should have left behind. The GM will quietly do something with it.
 - **Anchor Ledger** — the crew's record of every Anchor decision they've made.
+- **Hunting ground** — the district the firm works best in (yours: Old City), with a favorite kind of job (yours: an **Extraction**, getting an Anchor, a Relic or a Biological out). That kind of job there gets +1d to gather information and a free extra downtime activity.
+- **Cohort** — a gang or expert who works for the crew; recruiting one costs crew upgrades.

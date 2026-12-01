@@ -61,5 +61,5 @@ Upstairs, with the kettle on, you decide what kind of firm this is: **Ambitious*
 
 ## Who You Met
 
-- **Consequence** — the shop cat. She has never once been helpful. She has never once been moved.
-- **Zoltar** — the fortune machine in the back corner. Unplugged for decades. The lamp is on anyway.
+- **[Consequence](Around-the-Shop.md#consequence)** — the shop cat. She has never once been helpful. She has never once been moved.
+- **[Zoltar](Around-the-Shop.md#zoltar)** — the fortune machine in the back corner. Unplugged for decades. The lamp is on anyway.

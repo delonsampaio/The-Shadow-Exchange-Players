@@ -24,6 +24,8 @@ The full steps (and the spoiler check) live in the private campaign repo's `00-C
 - Add Anchor decisions (newest first, with a picture card) to `docs/The-Anchor-Ledger.md` and newly met people to `docs/Known-Contacts.md`.
 - Add the session's tracks to `docs/Soundtrack.md` (with the campaign repo's `docs/tools/wiki_soundtrack.py`) and replace `docs/assets/map-city.jpg` if a newer map was shown.
 - If a newer map was shown, also update "Last updated after Session N" in `docs/Our-Map.md`.
+- Update `docs/The-Vault.md` (Coin, kept Biologicals and Relics) and add each creature the crew faced to `docs/The-Hunters-Journal.md` (only what the crew learned).
+- Add the session's Zoltar card to `docs/Around-the-Shop.md` (newest first), plus any new shop resident (a cohort, a creature) with its portrait.
 - Update `docs/The-Crew.md` and `docs/Our-Lair.md` only if the crew or the lair changed.
 - Refresh Home (`docs/index.md`): the Latest recap button **and** card both point at the newest recap; rewrite *Where we left off* and *What we're wondering* (below).
 

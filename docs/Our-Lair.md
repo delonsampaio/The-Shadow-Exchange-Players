@@ -8,7 +8,7 @@
 
 **Curios & Chronicles** is a licensed monster-hunting firm in Old City, the walled old quarter of present-day **Brackwater**. It has been operating for two years. You are the crew. Your front is a bookstore.
 
-You are good at this in the way that people who do hard, quiet work for years get good at it — not the way an action-movie hero is good at it. You have stories you don't tell. You have a system. You have a cat named Consequence who has never once reacted to anything unusual, and you have all decided to find this reassuring.
+You are good at this in the way that people who do hard, quiet work for years get good at it — not the way an action-movie hero is good at it. You have stories you don't tell. You have a system. You have a cat named [Consequence](Around-the-Shop.md#consequence) who has never once reacted to anything unusual, and you have all decided to find this reassuring.
 
 ---
 
@@ -20,9 +20,11 @@ A narrow three-story brick building sandwiched between two glass-and-steel skysc
 
 To any passerby: a struggling bookstore. Old parchment, vanilla, floor wax. A rotary phone. A half-knitted sweater on the reading chair. A sleeping cat on a 1962 mail-order catalog that has no business being there. The books are organized by a system only the crew understands.
 
-In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The machine has been unplugged at the wall for decades, and it should have no cards left. At closing on Session 0, it gave you one anyway.
+In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The machine has been unplugged at the wall for decades, and it should have no cards left. At closing on Session 0, it gave you one anyway ([every card so far](Around-the-Shop.md#zoltars-cards)).
 
 You push coins into the slot in a specific sequence — **a quarter, a dime, then a Canadian penny** (keep a stash; they stopped making them) — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with the heavy pneumatic hiss of a train door.
+
+**The Workshop** *(new since Session 0)* — a proper bench in the back room for long projects, so you can work on them without leaving the building. Anything you build there comes out one step better.
 
 ### The Containment Suite
 

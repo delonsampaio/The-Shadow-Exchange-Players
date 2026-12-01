@@ -27,7 +27,6 @@ theme:
     - navigation.instant
     - navigation.tabs
     - navigation.top
-    - navigation.footer
     - navigation.indexes
     - content.tooltips
     - content.code.copy
@@ -59,9 +58,12 @@ nav:
           - Session-Recaps.md
           - "Session 0 — The Bookshop Existed Before You Did": Session-00-Recap.md
       - The Anchor Ledger: The-Anchor-Ledger.md
+      - The Vault: The-Vault.md
+      - The Hunter's Journal: The-Hunters-Journal.md
       - Soundtrack: Soundtrack.md
   - The World:
       - The Crew: The-Crew.md
+      - Around the Shop: Around-the-Shop.md
       - Our Lair: Our-Lair.md
       - Our Map: Our-Map.md
       - Known Contacts: Known-Contacts.md

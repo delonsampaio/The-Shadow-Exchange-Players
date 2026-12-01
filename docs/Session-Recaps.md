@@ -1,6 +1,6 @@
 # Session Recaps
 
-*What the crew did, in order. Updated after every session. Written from the crew's perspective — no GM secrets.*
+*Every session so far, newest first, told the way the crew lived it.*
 
 ---
 
