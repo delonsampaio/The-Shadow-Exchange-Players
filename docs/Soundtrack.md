@@ -1,6 +1,6 @@
 # Soundtrack
 
-The music from our sessions: newest session first, tracks in the order they played. Every track was made for this campaign with Google's Lyria music model (AI-generated).
+The music from our sessions: newest session first, tracks in the order they played. Every track was made for this campaign.
 
 New tracks are added after each session.
 

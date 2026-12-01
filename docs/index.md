@@ -16,7 +16,6 @@ title: The Shadow Exchange
 
 [Latest recap :material-arrow-right:](Session-00-Recap.md){ .md-button .md-button--primary }
 [The Crew](The-Crew.md){ .md-button }
-[Quick Start](Quick-Start.md){ .md-button }
 
 </div>
 </div>
@@ -66,7 +65,7 @@ title: The Shadow Exchange
 - :material-notebook:{ .lg } **[The Hunter's Journal](The-Hunters-Journal.md)** — everything the firm has hunted, and what worked.
 - :material-safe:{ .lg } **[The Vault](The-Vault.md)** — Coin, and what's in the cold drawers and the vault.
 - :material-domain:{ .lg } **[The Factions](The-Factions.md)** — the Ministry, Apex Aegis, the Twice-Born, and whoever you meet next.
-- :material-map:{ .lg } **[Our Map](Our-Map.md)** — Brackwater, and the places you've been.
+- :material-map:{ .lg } **[Maps](Maps.md)** — Brackwater, and the places you've been.
 - :material-music:{ .lg } **[Soundtrack](Soundtrack.md)** — the music from every session.
 - :material-sword-cross:{ .lg } **[Rules and Mechanics](Rules-and-Mechanics.md)** — the longer reference, all 12 actions.
 - :material-help-circle:{ .lg } **[Glossary](Glossary.md)** — the game's terms in one place.
