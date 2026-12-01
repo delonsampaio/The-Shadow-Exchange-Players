@@ -67,11 +67,16 @@ nav:
       - Glossary: Glossary.md
   - The World:
       - Our Lair: Our-Lair.md
+      - The Crew: The-Crew.md
+      - Our Map: Our-Map.md
       - Known Contacts: Known-Contacts.md
       - What Kind of Game: What-Kind-of-Game.md
   - The Campaign:
-      - Session Recaps: Session-Recaps.md
+      - Session Recaps:
+          - Session-Recaps.md
+          - "Session 0 — The Bookshop Existed Before You Did": Session-00-Recap.md
       - The Anchor Ledger: The-Anchor-Ledger.md
+      - Soundtrack: Soundtrack.md
 
 copyright: >
   This work is based on <a href="http://www.bladesinthedark.com/">Blades in the Dark</a>, product of One Seven Design, developed and authored by John Harper, and licensed for our use under the <a href="http://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported license</a>.

@@ -27,7 +27,7 @@ The full steps (and the spoiler check) live in the private campaign repo's `00-C
 
 ## The Home page evolves as the campaign is played
 - **Before Session 1:** Home is onboarding (three "Start here" cards). Leave it.
-- **After the first recap is published:** swap those cards for three **current-state** cards, and refresh them after every session:
+- **After Session 1's recap is published** (Session 0 has a recap too, but Home switches at Session 1): swap those cards for three **current-state** cards, and refresh them after every session:
 
 ```markdown
 <div class="grid cards" markdown>

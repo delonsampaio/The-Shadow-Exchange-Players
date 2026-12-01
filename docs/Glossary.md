@@ -30,6 +30,7 @@
 - **Desperate = XP** — every Desperate action roll earns 1 XP in that action's attribute.
 
 ## The world
+- **Brackwater** — your city: a port on a soggy river delta, five districts (Old City, the Docks, the Overhang, the Meridian, the Fairground). Present day. Nobody digs deep here: six feet down, you hit water.
 - **The Ministry** — the government body that keeps the supernatural secret. They send your jobs in damp envelopes.
 - **Apex Aegis** — a rich private firm that treats the supernatural like a mine.
 - **The cover-up** — keeping the public from knowing monsters are real. If it fails, you lose your license and maybe more.

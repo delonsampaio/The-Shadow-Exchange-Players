@@ -205,5 +205,11 @@ Not in the kit: lights (a flare, a lamp or a torch is a Flashback or something y
 
 ---
 
+## Phones and the Internet
+
+Public information (addresses, names, news, business listings) is free: just look it up, no roll. The weird stuff online is mostly hoax and cover story: it gives you a lead, and the real answer is out in the city.
+
+---
+
 **Next step →** [Downtime Guide](Downtime-Guide.md) · [Glossary](Glossary.md)
 { .next-step }

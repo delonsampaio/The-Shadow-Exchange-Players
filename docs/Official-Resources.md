@@ -24,9 +24,9 @@ Print it, or fill it in on a tablet/computer. **Pick one playbook** (the [Charac
 
 ---
 
-## 2. A few things on the sheet to ignore (this isn't that city)
+## 2. A few things on the sheet to ignore (we're in present-day Brackwater)
 
-The official sheets are written for the game's default setting. **Our campaign is in a different city**, so:
+The official sheets are written for the game's default setting. **Our campaign is set in Brackwater, in the present day**, so:
 
 - **Heritage list** (Akoros, Skovlan, etc.): ignore it. **Write your own heritage** — wherever *your* character is from.
 - **"Dangerous Friends" names** (the list of five NPCs): ignore the *names*. Use the **type** as a starting point ("a pugilist," "a physicker," "an extortionist") and **invent a name** that belongs in our world. The GM will help at Session 0.

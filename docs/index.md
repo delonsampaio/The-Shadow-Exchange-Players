@@ -15,8 +15,8 @@ title: The Shadow Exchange
 <p class="hero__tag">Quiet dread. Moral weight. A cat who is always asleep on the evidence.</p>
 
 [1. Quick Start :material-arrow-right:](Quick-Start.md){ .md-button .md-button--primary }
-[Session 0 checklist](Before-Session-0.md){ .md-button }
-[Session 0 agenda](Session-0-Agenda.md){ .md-button }
+[The Crew](The-Crew.md){ .md-button }
+[Session 0 recap](Session-00-Recap.md){ .md-button }
 
 </div>
 </div>
@@ -83,6 +83,8 @@ The single biggest shift: **one roll produces a complete result**, including bot
 <div class="grid cards" markdown>
 
 - :material-home-city:{ .lg } **[Our Lair](Our-Lair.md)** — the bookshop, the building, and what your characters already know.
+- :material-map:{ .lg } **[Our Map](Our-Map.md)** — Brackwater, and the places you've been.
+- :material-music:{ .lg } **[Soundtrack](Soundtrack.md)** — the music from every session.
 - :material-sword-cross:{ .lg } **[Rules and Mechanics](Rules-and-Mechanics.md)** — the longer reference, all 12 actions.
 - :material-help-circle:{ .lg } **[Glossary](Glossary.md)** — the game's terms in one place.
 - :material-download:{ .lg } **[Official Resources](Official-Resources.md)** — free playbook sheets and the official rules.

@@ -14,7 +14,7 @@ Build your character before Session 0. Send the GM what this guide asks for. We'
 
 ## Who you are
 
-You are not making "a character who hunts monsters." You are making **one of the people who run a small, underfunded monster-hunting firm called Curios & Chronicles, fronted by a bookstore in a city where the supernatural is real and the public doesn't know it.**
+You are not making "a character who hunts monsters." You are making **one of the people who run a small, underfunded monster-hunting firm called Curios & Chronicles, fronted by a bookstore in **Brackwater**, a present-day port city where the supernatural is real and the public doesn't know it.**
 
 This is the second year of the firm's existence. Your character has already done some of this work. They have a system. They have stories they don't tell.
 
@@ -48,7 +48,7 @@ If you're not sure what to pick, ask the GM. The GM knows what the rest of the t
 
 - **Name & alias** — what you're called, and what you call yourself on the job.
 - **Look** — three details. Reach for weather, posture, and a tell. ("Damp wool coat. Stooped. Never makes eye contact when answering directly.") Less is more.
-- **Heritage** — where you're from. The campaign is a modern hidden-supernatural city. Pick a place that grounds your character. *(Ignore the heritage list printed on the official sheet — it's for a different city.)*
+- **Heritage** — where you're from. The campaign is set in **Brackwater** in the present day, but your character can come from anywhere. Pick a place that grounds your character. *(Ignore the heritage list printed on the official sheet — it's for a different city.)*
 - **Background** — what you did before you found out monsters were real. Pick one of the standard backgrounds (*Academic, Labor, Law, Trade, Military, Noble, Underworld*) and write a one-line specific job. Not "law enforcement" — "forensic accountant for a firm that handled industrial insurance claims."
 - **Vice & Purveyor** — what unhealthy thing you indulge to clear Stress, and the specific person or place who supplies it. Pick a vice you find interesting to *play*, not just one that sounds cool. You'll be returning to this every downtime. Options: *Faith, Gambling, Luxury, Obligation, Pleasure, Stupor, Weird.*
 

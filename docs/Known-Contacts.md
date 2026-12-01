@@ -3,7 +3,7 @@
 
 People the crew has found, built trust with, and returns to. Not friends, exactly — relationships that work because both sides understand what the other needs.
 
-*This page will grow as the campaign does.*
+*This page will grow as the campaign does. Each hunter's own Friend and Rival (Rob Flavio included) is on [The Crew](The-Crew.md#friends-and-rivals).*
 
 ---
 

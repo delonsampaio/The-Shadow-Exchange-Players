@@ -1,12 +1,12 @@
 # Our Lair — Curios & Chronicles
 
-*What your characters know before the first session.*
+*Your shop, your cellar, and what your characters know, as of Session 0.*
 
 ---
 
 ## The Firm
 
-**Curios & Chronicles** is a licensed monster-hunting firm in Old City. It has been operating for two years. You are the crew. Your front is a bookstore.
+**Curios & Chronicles** is a licensed monster-hunting firm in Old City, the walled old quarter of present-day **Brackwater**. It has been operating for two years. You are the crew. Your front is a bookstore.
 
 You are good at this in the way that people who do hard, quiet work for years get good at it — not the way an action-movie hero is good at it. You have stories you don't tell. You have a system. You have a cat named Consequence who has never once reacted to anything unusual, and you have all decided to find this reassuring.
 
@@ -22,7 +22,7 @@ To any passerby: a struggling bookstore. Old parchment, vanilla, floor wax. A ro
 
 In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The cards are long gone. The machine has been unplugged at the wall for decades.
 
-You push a specific coin into the slot in a specific sequence — a code only you know — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with the heavy pneumatic hiss of a train door.
+You push coins into the slot in a specific sequence — **a quarter, a dime, then a Canadian penny** (keep a stash; they stopped making them) — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with the heavy pneumatic hiss of a train door.
 
 ### The Containment Suite
 
@@ -58,6 +58,8 @@ On the plaster by the iron stair, in five different hands, is **the Wall of Rule
 4. If it sings, it goes in the vault *and you leave.*
 5. Do not feed Consequence from the evidence.
 6. *(in red ink, a sixth hand)* Do not trust anything that offers you tea.
+
+*Rule One is Owen's. It is not a basement, it is a cellar, and nobody discusses it.*
 
 *Nobody will tell you who wrote Rule 6.*
 

@@ -6,7 +6,7 @@ Your concept will land better if you arrive knowing the register.
 
 ## The short version
 
-This is **industrial-occult noir**. Quiet dread, moral weight, texture. The work is interesting because it costs something. You are not heroes in the traditional sense — you are professionals doing a hard job in a world that does not acknowledge the job exists.
+This is **industrial-occult noir**, set in **Brackwater**, a rain-soaked port city, in the present day. Phones and the internet work; the hidden world just isn't on them. Quiet dread, moral weight, texture. The work is interesting because it costs something. You are not heroes in the traditional sense — you are professionals doing a hard job in a world that does not acknowledge the job exists.
 
 ---
 
