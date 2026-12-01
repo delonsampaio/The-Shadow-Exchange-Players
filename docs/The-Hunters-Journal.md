@@ -22,6 +22,7 @@
 
 <!-- New entry, newest first (only what the crew saw or learned at the table):
 ## Name { #slug }
+![What the crew saw](assets/creatures/name.jpg){ .portrait }   (only once the crew has seen it; the form they saw)
 **On the Trophy Wall** / **Not on the Trophy Wall.** Session N, where.
 - **What we think it is:**
 - **The signs:**
