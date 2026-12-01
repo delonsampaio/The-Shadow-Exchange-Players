@@ -83,13 +83,23 @@
     var flagged = false;
     try { flagged = sessionStorage.getItem(PHONE_KEY) === "1"; sessionStorage.removeItem(PHONE_KEY); } catch (e) { /* private mode */ }
     if (!flagged || !isPhone()) return;
-    ["__drawer", "__toc"].forEach(function (id) {
-      var t = document.getElementById(id);
-      if (t && !t.checked) { t.checked = true; t.dispatchEvent(new Event("change")); }
-    });
+    // The theme may close the menu again while it finishes the page change (later on slow
+    // phones), so keep it open for ~1.5 s, and stop as soon as the reader touches anything.
+    var tries = 0, stopped = false;
+    function stop() { stopped = true; }
+    document.addEventListener("pointerdown", stop, { once: true, capture: true });
+    (function hold() {
+      if (stopped) return;
+      ["__drawer", "__toc"].forEach(function (id) {
+        var t = document.getElementById(id);
+        if (t && !t.checked) { t.checked = true; t.dispatchEvent(new Event("change")); }
+      });
+      if (++tries < 15) setTimeout(hold, 100);
+      else document.removeEventListener("pointerdown", stop, { capture: true });
+    })();
   }
 
-  function wire() { wireOpenPage(); wireOtherPages(); setTimeout(reopenOnPhone, 50); }
+  function wire() { wireOpenPage(); wireOtherPages(); reopenOnPhone(); }
   if (typeof document$ !== "undefined") { document$.subscribe(wire); }
   else { document.addEventListener("DOMContentLoaded", wire); }
 })();
