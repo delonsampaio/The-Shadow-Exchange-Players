@@ -1,6 +1,6 @@
 # What Kind of Game Is This?
 
-Your concept will land better if you arrive knowing the register.
+*The register of the table: how scenes breathe, where the laughs live, and what the work costs.*
 
 ---
 
@@ -49,10 +49,10 @@ What you have instead:
 
 - A **Vice** that you return to under pressure. You will play this, and it will not be pretty.
 - A **Cursed Heirloom** that the GM has quietly wired to something you haven't found yet.
-- A **Friend and a Rival** who will appear in play within the first few sessions, with their own agendas.
+- A **Friend and a Rival** out in the city, with their own agendas.
 - A **history with this firm** — you have been doing this work for two years. You have stories you don't tell.
 
-When you make your character, ask: *what has two years of this work done to them?* Not "how cool are they" but "what are they carrying?" That question will generate better play than any ability selection.
+In play, the question is always: *what is this work doing to them now?* Not "how cool are they" but "what are they carrying?"
 
 ---
 
@@ -82,9 +82,4 @@ When a scene feels quiet: stay in it. Ask what your character notices. Describe 
 
 ---
 
-*Build a character who fits a world that is grey, procedural, and quietly unsettling. Leave room in your concept for them to be changed by the work. That's the game.*
-
----
-
-**Next step →** [Our Lair](Our-Lair.md) — meet the bookshop · or jump to [Character Creation Guide](Character-Creation-Guide.md)
-{ .next-step }
+*A world that is grey, procedural, and quietly unsettling, and three people being changed by the work. That's the game.*

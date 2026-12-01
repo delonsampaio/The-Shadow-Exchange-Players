@@ -23,11 +23,12 @@ The full steps (and the spoiler check) live in the private campaign repo's `00-C
 - Add `docs/Session-NN-Recap.md` with its banner image, add it to `nav:` (newest first, title in double quotes), and link it from `docs/Session-Recaps.md`.
 - Add Anchor decisions (newest first, with a picture card) to `docs/The-Anchor-Ledger.md` and newly met people to `docs/Known-Contacts.md`.
 - Add the session's tracks to `docs/Soundtrack.md` (with the campaign repo's `docs/tools/wiki_soundtrack.py`) and replace `docs/assets/map-city.jpg` if a newer map was shown.
+- If a newer map was shown, also update "Last updated after Session N" in `docs/Our-Map.md`.
 - Update `docs/The-Crew.md` and `docs/Our-Lair.md` only if the crew or the lair changed.
+- Refresh Home (`docs/index.md`): the Latest recap button **and** card both point at the newest recap; rewrite *Where we left off* and *What we're wondering* (below).
 
-## The Home page evolves as the campaign is played
-- **Before Session 1:** Home is onboarding (three "Start here" cards). Leave it.
-- **After Session 1's recap is published** (Session 0 has a recap too, but Home switches at Session 1): swap those cards for three **current-state** cards, and refresh them after every session:
+## The Home page (refresh after every session)
+Since Session 0, Home is campaign-first: the hero buttons (**Latest recap**, **The Crew**, **Quick Start**), three **"The story so far"** cards, the pitch quote, and "Where to go next". The onboarding pages are retired; Quick Start and *Build a New Character* live under **The Rules**; the official sheet links are on Build a New Character (and each PC's playbook on The Crew), the official-rules links at the end of Rules and Mechanics. After every session, point the Latest recap button and card at the newest recap and refresh the other two cards:
 
 ```markdown
 <div class="grid cards" markdown>
@@ -48,13 +49,11 @@ The full steps (and the spoiler check) live in the private campaign repo's `00-C
     - Another one
 
 </div>
-
-*New here? [Start here](Quick-Start.md).*
 ```
 
-- Keep the hero and pitch quote. The **Start Here** tab and onboarding pages stay for reference.
 - Optional: a small "Crew status" table (Coin, Heat, Rep, and only clocks the players have seen).
 - These cards get the **same spoiler check** as the recap — publish only what the crew has learned.
+- **The Crew** (`docs/The-Crew.md`): one section per PC (`## Name { #first-name }`) with that PC's Friend and Rival under it, jump links at the top, then the firm.
 
 ## IMPORTANT — spoilers
 This site is **public** and is read by the players. **Publish only what the players' characters have actually seen or learned.** Before publishing any campaign content, run the **spoiler check in the GM's private notes** (`Wiki-Update-Protocol.md` in the private campaign repo). If you are unsure whether something is a secret, **leave it out** and ask the GM.

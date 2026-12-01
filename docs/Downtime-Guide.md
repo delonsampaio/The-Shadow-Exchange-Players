@@ -20,7 +20,7 @@ If you clear more Stress than you currently have, you **overindulge** — your p
 *One sentence is enough for the scene: "I spend the afternoon at Harlan's diner, three cups of coffee and a conversation I don't quite remember the end of."*
 
 ### Acquire Asset
-Roll to acquire a temporary item or resource for the next score — special equipment, a hired hand, access to a specific location. Quality of what you can get scales with the crew's Tier (currently 0, so your options are modest).
+Roll to acquire a temporary item or resource for the next score — special equipment, a hired hand, access to a specific location. Quality of what you can get scales with the crew's Tier (you started at Tier 0, so your options are modest for now; *Pack Rats* gives you +1d).
 
 ### Long-Term Project
 Work toward a personal goal that takes more than one session. You describe what you're doing and roll the relevant action; ticks on a clock track your progress. When the clock fills, the project completes.
@@ -32,7 +32,7 @@ Good first projects:
 - Mending a relationship with your Close Friend NPC.
 - Following up on an entry in the Hunter's Journal.
 
-*If you pick this activity in Session 1's downtime, you are starting a character throughline.*
+*Starting a project in an early downtime kicks off a character throughline.*
 
 ### Recover
 Seek out a physicker (a medic or healer) to begin clearing Harm. Your healer rolls (Tinker for a PC with the Physicker ability, or the NPC's quality) and you mark segments on your healing clock. When the clock fills, your Harm drops by one level.
@@ -68,8 +68,3 @@ After every score the GM rolls one Entanglement — an unwanted consequence from
 ## A note on Vice
 
 Your character's Vice is not a character flaw to be optimized away. It is the thing your character reaches for when the work gets to be too much. Play the Vice scene. Give it texture. The campaign earns its weight in those scenes as much as in the scores.
-
----
-
-**Next step →** [Glossary](Glossary.md) · [Before Session 0](Before-Session-0.md)
-{ .next-step }

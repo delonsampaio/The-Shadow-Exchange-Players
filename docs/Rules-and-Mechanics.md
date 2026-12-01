@@ -38,7 +38,7 @@ You can negotiate these. Saying "I take it slow and careful" might shift from Ri
 
 Your character has 12 action ratings — dots from 0 to 4. When you roll, you build a dice pool equal to your rating. Zero dots means you roll 2 dice and take the *lowest* (called a zero-die roll).
 
-Distribute your dots knowing what each action covers:
+What each action covers:
 
 ### Insight — the thinking attribute
 
@@ -211,5 +211,14 @@ Public information (addresses, names, news, business listings) is free: just loo
 
 ---
 
-**Next step →** [Downtime Guide](Downtime-Guide.md) · [Glossary](Glossary.md)
-{ .next-step }
+## The official rules
+
+The [Quick Start](Quick-Start.md) and this page cover what you need at the table. If you get curious, the official rules are free on bladesinthedark.com:
+
+- [The Basics](https://bladesinthedark.com/basics): a friendly overview
+- [The Characters](https://bladesinthedark.com/characters) · [Actions & Attributes](https://bladesinthedark.com/actions-attributes)
+- [Action Roll](https://bladesinthedark.com/action-roll) · [Position & Effect](https://bladesinthedark.com/setting-position-effect) · [Stress & Trauma](https://bladesinthedark.com/stress-trauma) · [Resistance](https://bladesinthedark.com/resistance-armor)
+- [Downtime](https://bladesinthedark.com/downtime) · [Heat](https://bladesinthedark.com/heat) · [Entanglements](https://bladesinthedark.com/entanglements)
+- Your playbook sheet: tap your playbook on [The Crew](The-Crew.md); every playbook and the other official sheets are on [Build a New Character](Character-Creation-Guide.md).
+
+*Blades in the Dark* is a game by John Harper (One Seven Design); support the creators by [buying the book](https://evilhat.com/product/blades-in-the-dark/) if you enjoy it.

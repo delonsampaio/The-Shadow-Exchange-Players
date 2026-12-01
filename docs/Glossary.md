@@ -14,8 +14,8 @@
 - **Engagement roll** — the first roll of a job; it decides how the job starts.
 - **Score** — a job. **Downtime** — what you do between jobs. **Entanglement** — a problem that finds you after a job.
 - **Playbook** — your character type. **Vice** — the unhealthy thing you do to clear Stress.
-- **Crew XP / Rep / Tier** — how the crew grows: *Rep* is reputation, *Tier* is how big and powerful the crew is (you start at 0).
-- **Heat** — how much attention the crew has drawn. **Coin** — money.
+- **Crew XP / Rep / Tier** — how the crew grows: *Rep* is reputation, *Tier* is how big and powerful the crew is (you start at 0). *Hold* (weak or strong) is how secure that Tier is: 12 Rep makes a weak hold strong; the next 12 Rep plus (new Tier × 8) Coin raises your Tier.
+- **Heat** — how much attention the crew has drawn; at Heat 9 it clears and your **Wanted** level rises by 1 (worse trouble after jobs). **Coin** — money.
 
 - **Attribute (Insight / Prowess / Resolve)** — three groups of four actions. Your attribute rating is **how many actions in that group have at least 1 dot** (0–4). You roll it to **resist**, and your *lowest* one for your **Vice**.
 - **Zero-dice roll** — if you have 0 dots in an action, roll **two** dice and take the **lowest**.
@@ -41,8 +41,3 @@
 - **Containment Suite** — the crew's hidden lab and vault behind the bookshop's Zoltar machine.
 - **Cursed Heirloom** — an object your character should have left behind. The GM will quietly do something with it.
 - **Anchor Ledger** — the crew's record of every Anchor decision they've made.
-
----
-
-**Next step →** [Before Session 0](Before-Session-0.md) — your checklist
-{ .next-step }

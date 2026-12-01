@@ -1,22 +1,14 @@
-# Character Creation Guide
+# Build a New Character
 
-<div class="onboard-steps">
-  <a href="../Quick-Start/">1. Quick Start</a>
-  <a class="active" href="../Character-Creation-Guide/">2. Build PC</a>
-  <a href="../Before-Session-0/">3. Send to GM</a>
-</div>
-
-**Read the [Quick Start](Quick-Start.md) first — it has the dice rule and all 12 actions on one screen. That's all you need.** Everything else ([What Kind of Game Is This](What-Kind-of-Game.md), [Our Lair](Our-Lair.md), [Rules and Mechanics](Rules-and-Mechanics.md)) is optional reference if you get curious.
-
-Build your character before Session 0. Send the GM what this guide asks for. We'll introduce everyone at the table and build the crew together.
+*For a new character: when one dies or retires, or a new player joins.* The new character joins through the story (a hunter from the lair's past, or someone asking for work), and the crew's Friends and Rivals carry over ([House Rules](House-Rules.md)). The dice and the 12 actions are on the [Quick Start](Quick-Start.md); see [The Crew](The-Crew.md) for who's already on the team.
 
 ---
 
 ## Who you are
 
-You are not making "a character who hunts monsters." You are making **one of the people who run a small, underfunded monster-hunting firm called Curios & Chronicles, fronted by a bookstore in **Brackwater**, a present-day port city where the supernatural is real and the public doesn't know it.**
+You are not making "a character who hunts monsters." You are making **someone joining Curios & Chronicles**: a small, underfunded monster-hunting firm fronted by a bookstore in Brackwater, a present-day port city where the supernatural is real and the public doesn't know it.
 
-This is the second year of the firm's existence. Your character has already done some of this work. They have a system. They have stories they don't tell.
+A new character starts like any other (the playbook's dots plus four more, one special ability) and joins the firm as it is now: its Tier, upgrades and vault. Old hand from the shop's past or someone new asking for work, you already know monsters are real.
 
 ---
 
@@ -36,11 +28,17 @@ Your playbook is your class. It gives you starting action dots, a list of specia
 
 **Every playbook starts with 3 dots already filled in:** Cutter — Skirmish 2, Command 1 · Hound — Hunt 2, Survey 1 · Leech — Tinker 2, Wreck 1 · Lurk — Prowl 2, Finesse 1 · Slide — Sway 2, Consort 1 · Spider — Consort 2, Study 1 · Whisper — Attune 2, Study 1. *(Check against your playbook sheet if you have one.)*
 
-> **Get your playbook sheet (free PDF):** see [Official Resources](Official-Resources.md) — one link per playbook. **Can't open it tonight?** Pick your playbook, your Vice and your Heirloom, and **we'll choose your special ability and your Friend/Rival at Session 0.**
+> **Get your playbook sheet (free PDF):** tap your playbook in the table above. Print it, or fill it in on a tablet or computer. *More official sheets:* [Blank Character Sheet](https://bladesinthedark.com/sites/default/files/sheets/blades_sheets_v8_2_Blank_Character_Sheet.pdf) · [Core Play Sheets](https://bladesinthedark.com/sites/default/files/sheets/blades_core_playsheets.pdf) (one-page rules and crew reference) · [Full Player's Kit](https://bladesinthedark.com/sites/default/files/blades_playerkit_v8_2.pdf) · [All downloads](https://bladesinthedark.com/downloads).
+> **Phone tip:** open the PDF in your browser and use "Share → Print/Save", or just read the abilities. **Can't open it?** Pick your playbook, your Vice and your Heirloom, and **choose your special ability and your Friend/Rival with the GM** before your first session.
 
-**For a first-time Blades table:** at least one Spider or Slide. Both have abilities that engage the crew's world politically and socially rather than just through dice. If everyone picks Cutters, the campaign will fight a lot and miss a lot.
+**What to ignore on the official sheet** (it's written for the game's default setting; we're in present-day Brackwater):
 
-If you're not sure what to pick, ask the GM. The GM knows what the rest of the table is building and can tell you what slot is open.
+- **Heritage list** (Akoros, Skovlan, etc.): ignore it. **Write your own heritage**, wherever *your* character is from.
+- **"Dangerous Friends" names** (the list of five NPCs): ignore the *names*. Use the **type** as a starting point ("a pugilist," "a physicker," "an extortionist") and **invent a name** that belongs in our world. The GM will help.
+- **"Duskwall" or other setting names:** not ours.
+- Everything else (**special abilities, action dots, Vice, backgrounds, Load, XP**) works exactly as written.
+
+**Fill a gap:** look at what [The Crew](The-Crew.md) already covers. A Spider or Slide engages the crew's world politically and socially rather than just through dice; a crew of all Cutters fights a lot and misses a lot. If you're not sure, ask the GM which slot is open.
 
 ---
 
@@ -90,14 +88,14 @@ Rules of thumb:
 
 Your playbook lists contacts. **Pick one as a Close Friend** (someone who'll help you, with strings) and **one as a Rival** (someone who creates friction, with leverage).
 
-Both will appear in play early in the campaign. Tell the GM:
+Both will appear in play soon after you join (the other hunters' Friends and Rivals stay in the city too). Tell the GM:
 
 - Your Friend's name and one sentence on why this person owes you, or you owe them.
 - Your Rival's name and one sentence on why the friction.
 
 Make them **new people from your character's own life**. Director Vance (head of the Ministry's local office) is too senior to be your Friend or Rival, so keep any Ministry or Apex contact at clerk level. Harlan Okafor (see [Known Contacts](Known-Contacts.md)) works as a Friend but not as a Rival.
 
-These are not optional flavor. They are how the GM knows which NPCs to put on stage in the opening months.
+These are not optional flavor. They are how the GM knows which NPCs to put on stage around you.
 
 ---
 
@@ -124,7 +122,7 @@ Bring the object, where it came from, and why you should have left it behind —
 Pick one and answer it in one sentence. Send it with your sheet.
 
 - *What does your character think this work is for?*
-- *Why is your character still doing this?*
+- *Why is your character stepping into (or staying in) this work?*
 - *What does your character want, in plain language, that this work might give them?*
 
 Your answer becomes part of how the GM weights what happens to your character specifically.
@@ -133,14 +131,22 @@ Your answer becomes part of how the GM weights what happens to your character sp
 
 ## What to send the GM
 
-When Steps 1–8 are done, copy the template on **[Before Session 0](Before-Session-0.md)** and send the GM your choices. That's enough — everything else, we figure out at the table.
+When Steps 1–8 are done, copy this, fill in the blanks and send it to the GM. That's enough; everything else, we figure out at the table.
+
+```text
+1. Playbook:
+2. Name / alias:
+   Look (3 details):
+   Heritage & background:
+   Vice & purveyor:
+3. My 4 extra action dots:
+4. Starting special ability:
+5. Close Friend (name + 1 sentence):
+6. Rival (name + 1 sentence):
+7. Cursed Heirloom (the object, where it came from, why you should have left it behind):
+8. My answer (to one of the three questions above):
+```
 
 ---
 
 **Play to make the story interesting, not to win.** The system rewards taking damage, trauma and complicated moral hits; your character's worst moments are where the campaign earns its weight.
-
----
-
-**Next step →** [Before Session 0](Before-Session-0.md) — your checklist
-{ .next-step }
-

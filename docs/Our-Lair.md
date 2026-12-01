@@ -1,6 +1,6 @@
 # Our Lair — Curios & Chronicles
 
-*Your shop, your cellar, and what your characters know, as of Session 0.*
+*Your shop, your cellar, and what your characters know.*
 
 ---
 
@@ -20,7 +20,7 @@ A narrow three-story brick building sandwiched between two glass-and-steel skysc
 
 To any passerby: a struggling bookstore. Old parchment, vanilla, floor wax. A rotary phone. A half-knitted sweater on the reading chair. A sleeping cat on a 1962 mail-order catalog that has no business being there. The books are organized by a system only the crew understands.
 
-In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The cards are long gone. The machine has been unplugged at the wall for decades.
+In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The machine has been unplugged at the wall for decades, and it should have no cards left. At closing on Session 0, it gave you one anyway.
 
 You push coins into the slot in a specific sequence — **a quarter, a dime, then a Canadian penny** (keep a stash; they stopped making them) — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with the heavy pneumatic hiss of a train door.
 
@@ -96,8 +96,3 @@ You also keep what you find. Monster parts, supernatural objects, things the Min
 ## The Practical Stuff
 
 Your characters have worked in this building for two years. If you want to know whether you'd know something about the lair or its equipment — you would.
-
----
-
-**Next step →** [Character Creation Guide](Character-Creation-Guide.md) — build your character
-{ .next-step }

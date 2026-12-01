@@ -1,12 +1,6 @@
-# Quick Start — Read This First
+# Quick Start
 
-<div class="onboard-steps">
-  <a class="active" href="../Quick-Start/">1. Quick Start</a>
-  <a href="../Character-Creation-Guide/">2. Build PC</a>
-  <a href="../Before-Session-0/">3. Send to GM</a>
-</div>
-
-*New to Blades? This page is the whole system on one screen. [Rules and Mechanics](Rules-and-Mechanics.md) is the longer reference.*
+*The whole system on one screen: keep it open at the table. [Rules and Mechanics](Rules-and-Mechanics.md) is the longer reference.*
 
 ---
 
@@ -30,7 +24,7 @@ Roll as many six-sided dice as your **rating** in that action. **Look at the hig
 You can negotiate these. *"Can I go slower to be safer?"* is a great question.
 
 ## Stress — your reserve of willpower
-You spend **Stress** to push harder, help a friend, or **resist** a consequence. At 9 you take a **Trauma** (you're out of the scene and return at 0 Stress; a fourth retires the character) — permanent, and it makes your character *more* interesting, not worse. You clear Stress in Downtime by indulging your **Vice**.
+You spend **Stress** to **push** yourself (**2 Stress** for +1d or +1 Effect), **assist** a friend (**1 Stress** gives them +1d), or **resist** a consequence. At 9 you take a **Trauma** (you're out of the scene and return at 0 Stress; a fourth retires the character) — permanent, and it makes your character *more* interesting, not worse. You clear Stress in Downtime by indulging your **Vice**.
 
 ## Resist it — it always works (commit first, then roll)
 When something bad happens, you can say *"I resist."* You roll, and the **higher the die, the cheaper it is** (a 6 is free). Think of it as a reaction you declare *after* seeing the consequence land.
@@ -48,9 +42,19 @@ Realize mid-job that you needed a key, a contact, or a disguise? You can say *"I
 
 *(0 dots = roll two dice and take the **lower**.)* **Bonus:** whenever you roll a **Desperate** action, you mark **1 XP** right away — daring is rewarded.
 
-*Longer references (when you're curious):* [Rules and Mechanics](Rules-and-Mechanics.md) · [Downtime Guide](Downtime-Guide.md) · [Character Creation Guide](Character-Creation-Guide.md)
+**Load:** before a job, pick Light (**3**), Normal (**5**) or Heavy (**6**); choose the actual items when you need them, mid-job.
 
----
+## This is not D&D: here's what's different
 
-**Next step →** [Character Creation Guide](Character-Creation-Guide.md) — build your character
-{ .next-step }
+| In D&D / Pathfinder | In *The Shadow Exchange* |
+|---|---|
+| Attack roll + damage roll | One roll. Most rolls produce both an outcome *and* a complication, even on a success. |
+| HP attrition | **Stress** (push harder, resist consequences) and **Harm** (slow, accumulated damage). |
+| Class features + spell slots | **Action ratings** (12 broad actions) and **special abilities** (playbook). |
+| Plan before entering | **Engagement roll** drops you into the score already in progress. Plan retroactively via flashback. |
+| GM rolls vs. you | You roll your own dice; the GM only rolls for the world's trouble between jobs. |
+| Loot is loot | Some loot has a name. A monster's tether to the human world is a person's most precious thing. Taking it has weight. |
+
+The single biggest shift: **one roll produces a complete result**, including both what you accomplished and what it cost you. Everything bites back a little.
+
+*Longer references:* [Rules and Mechanics](Rules-and-Mechanics.md) · [Downtime Guide](Downtime-Guide.md) · [Glossary](Glossary.md) · [Core Play Sheets (PDF)](https://bladesinthedark.com/sites/default/files/sheets/blades_core_playsheets.pdf)
