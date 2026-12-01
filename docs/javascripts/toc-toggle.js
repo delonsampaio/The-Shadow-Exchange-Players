@@ -3,7 +3,8 @@
 // the ≡ BUTTON (phone) shows that page's sections in the menu without leaving this page.
 // - PC, the page you're on: its sections start folded; name or arrow folds/unfolds them,
 //   and the reader's choice is remembered.
-// - PC, any other page: the arrow unfolds its sections right under it.
+// - PC, any other page: the arrow unfolds its sections right under it; one list is unfolded
+//   at a time (opening one folds the others), and the arrow folds it again.
 // - Phone, any other page: ≡ slides in a panel with its sections (the theme's own ≡ does
 //   this for the page you're on).
 // - Groups with sub-sections (e.g. "The activities") fold behind their own arrow on a PC;
@@ -71,16 +72,35 @@
     });
   }
 
+  // PC: one list unfolded at a time. Fold every other page's list, and the open page's own
+  // sections too (without changing the reader's remembered choice).
+  function foldOthers(keep) {
+    document.querySelectorAll(".md-nav--primary li.se-peek-open").forEach(function (li) {
+      if (li !== keep) li.classList.remove("se-peek-open");
+    });
+    var own = document.querySelector(".md-nav--primary .se-toc.se-toc-open");
+    if (own && own !== keep) {
+      own.classList.remove("se-toc-open");
+      var l = own.querySelector(":scope > a.md-nav__link");
+      if (l) l.setAttribute("aria-expanded", "false");
+    }
+  }
+
   // PC: unfold another page's sections under its name.
   function togglePeek(li, a, key) {
     var peek = li.querySelector(":scope > nav.se-peek");
-    if (peek) { li.classList.toggle("se-peek-open"); return; }
+    if (peek) {
+      if (!li.classList.contains("se-peek-open")) foldOthers(li);
+      li.classList.toggle("se-peek-open");
+      return;
+    }
     sections().then(function (data) {
       if (!data[key]) { a.click(); return; }   // no data: fall back to opening the page
       peek = el("nav", "md-nav md-nav--secondary se-peek");
       peek.appendChild(sectionList(data[key], a.href.split("#")[0]));
       li.appendChild(peek);
       wireGroups(peek);
+      foldOthers(li);
       li.classList.add("se-peek-open");
     });
   }
@@ -148,6 +168,7 @@
     link.addEventListener("click", function (e) {
       e.preventDefault(); e.stopPropagation();
       var open = !item.classList.contains("se-toc-open");
+      if (open) foldOthers(item);
       set(open); remember(open);
     });
     wireGroups(toc);

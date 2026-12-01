@@ -147,7 +147,7 @@
   .se-sub-arrow { width: 1em; height: 1em; opacity: .8; }
   .se-toc.se-toc-open > a .se-toc-arrow { transform: rotate(90deg); }
   .se-peek-open > a .se-toc-arrow { transform: rotate(90deg); }
-  .md-nav--primary li:not(.se-peek-open) > nav.se-peek { display: none; }
+  .md-nav--primary li:not(.se-peek-open) > nav.se-peek { display: none !important; }
   .md-nav--primary .se-sub > nav.md-nav { display: none; }
   .md-nav--primary .se-sub.se-sub-open > nav.md-nav,
   .md-nav--primary .se-sub:has(nav .md-nav__link--active) > nav.md-nav { display: block; }
