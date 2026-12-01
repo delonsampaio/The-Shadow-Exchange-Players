@@ -20,7 +20,7 @@ It is built with **MkDocs Material** and republished automatically by GitHub Act
 
 ## After every session
 The full steps (and the spoiler check) live in the private campaign repo's `00-Canon/Wiki-Update-Protocol.md`. In short:
-- Add `docs/Session-NN-Recap.md` with its banner image, add it to `nav:` (newest first, title in double quotes), and link it from `docs/Session-Recaps.md`.
+- Add `docs/Session-NN-Recap.md` with its banner image, add it to `nav:` (newest first, title in double quotes), and link it from `docs/Session-Recaps/index.md` (links there start with `../`).
 - Add Anchor decisions (newest first, with a picture card) to `docs/The-Anchor-Ledger.md` and newly met people to `docs/Known-Contacts.md`.
 - Add the session's tracks to `docs/Soundtrack.md` (with the campaign repo's `docs/tools/wiki_soundtrack.py`) and replace `docs/assets/map-city.jpg` if a newer map was shown.
 - If a newer map was shown, also update "Last updated after Session N" in `docs/Maps.md`.

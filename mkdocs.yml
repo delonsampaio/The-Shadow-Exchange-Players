@@ -36,6 +36,7 @@ theme:
 
 extra_javascript:
   - javascripts/home-title.js
+  - javascripts/toc-toggle.js
 
 extra_css:
   - https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap
@@ -59,7 +60,7 @@ nav:
   - Home: index.md
   - The Campaign:
       - Session Recaps:
-          - Session-Recaps.md
+          - Session-Recaps/index.md
           - "Session 0 — The Bookshop Existed Before You Did": Session-00-Recap.md
       - The Anchor Ledger: The-Anchor-Ledger.md
       - The Vault: The-Vault.md

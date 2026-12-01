@@ -127,12 +127,27 @@
 .md-nav__link:hover { color: var(--se-blue); }
 
 /* ---------- Left menu: a page's own sections read as a level below the pages ---------- */
-.md-nav--primary .md-nav--secondary { border-left: 2px solid var(--se-amber-dim) !important; margin: .15rem 0 .45rem .6rem; }
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav--secondary { border-left: 2px solid var(--se-amber-dim) !important; margin: .15rem 0 .45rem .6rem; }
+}
 .md-nav--primary .md-nav--secondary .md-nav__link { color: var(--md-default-fg-color--light); font-size: .95em; }
 .md-nav--primary .md-nav--secondary .md-nav .md-nav__link { color: var(--md-default-fg-color--light); font-size: .86em; opacity: .85; }
 .md-nav--primary .md-nav--secondary .md-nav__link:hover { color: var(--se-blue); }
 .md-nav--primary .md-nav--secondary .md-nav__link--active,
 .md-nav--primary .md-nav--secondary .md-nav__link--passed.md-nav__link--active { color: var(--se-amber) !important; }
+
+/* PC only: the open page's sections fold behind an arrow (javascripts/toc-toggle.js) */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .se-toc > .md-nav--secondary { display: none !important; }
+  .md-nav--primary .se-toc.se-toc-open > .md-nav--secondary { display: block !important; }
+  .md-nav--primary .se-toc > a.md-nav__link { display: flex; align-items: center; justify-content: space-between; }
+  .se-toc-arrow { flex: none; width: 1.1em; height: 1.1em; margin-left: .4em; background-color: currentColor;
+    -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.59 16.58 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>') center / contain no-repeat;
+            mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.59 16.58 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>') center / contain no-repeat;
+    transition: transform .2s; }
+  .se-toc.se-toc-open .se-toc-arrow { transform: rotate(90deg); }
+}
+@media screen and (max-width: 76.2344em) { .se-toc-arrow { display: none; } }
 
 /* ---------- Portraits: clear floats, tame on phones ---------- */
 .md-typeset img.portrait { float: right; width: 14rem; max-width: 42%; margin: .2rem 0 1rem 1.2rem; border-radius: 10px; border: 1px solid var(--se-line); }
