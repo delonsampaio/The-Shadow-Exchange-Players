@@ -1,5 +1,7 @@
 # The Hunter's Journal
 
+![The Hunter's Journal, shut on its reading stand](assets/wiki-hunters-journal.jpg){ .figure }
+
 *The crew's field notes on everything the firm has hunted: what you think it is, how you spotted it, and what worked. Only what you've learned yourselves goes in. Newest first.*
 
 **On the Trophy Wall** means its kind has a polaroid on the corkboard: **+1 die** when you Study that kind of monster again.

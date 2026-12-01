@@ -26,7 +26,8 @@ The full steps (and the spoiler check) live in the private campaign repo's `00-C
 - If a newer map was shown, also update "Last updated after Session N" in `docs/Our-Map.md`.
 - Update `docs/The-Vault.md` (Coin, kept Biologicals and Relics) and add each creature the crew faced to `docs/The-Hunters-Journal.md` (only what the crew learned).
 - Add the session's Zoltar card to `docs/Around-the-Shop.md` (newest first), plus any new shop resident (a cohort, a creature) with its portrait.
-- Update `docs/The-Crew.md` and `docs/Our-Lair.md` only if the crew or the lair changed.
+- Add a faction to `docs/The-Factions.md` when the crew first runs into it (only what the crew knows).
+- Update `docs/The-Crew.md` and `docs/Our-Lair.md` only if the crew or the lair changed (Our Lair is the building only).
 - Refresh Home (`docs/index.md`): the Latest recap button **and** card both point at the newest recap; rewrite *Where we left off* and *What we're wondering* (below).
 
 ## The Home page (refresh after every session)

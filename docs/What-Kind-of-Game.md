@@ -58,9 +58,9 @@ In play, the question is always: *what is this work doing to them now?* Not "how
 
 ## The cover-up
 
-The world does not know monsters are real. The Ministry enforces this actively. The crew's cover — a failing bookstore — exists to maintain it.
+The world does not know monsters are real. Your firm is licensed by **the Ministry**, the government body that runs the cover-up. They send jobs by damp manila envelope. Pay is minimal; they expect compliance and clean paperwork, and you've learned to be creative about compliance. The crew's cover, a failing bookstore, exists to keep the secret.
 
-This means: **a witness with a phone is a more serious complication than a wound.** A Ministry inspection is more dangerous than a creature. Exposure does not end a session; it can end careers, licenses, and in some circumstances, more than that.
+This means: **a witness with a phone is scarier than a wound.** A Ministry inspection is more dangerous than a creature. Exposure (video footage, credible witnesses, anything that reaches the press) doesn't end a session; it can end your license, and in some circumstances your freedom.
 
 Take the cover-up seriously and your character will have the right relationship to the world.
 
@@ -68,7 +68,9 @@ Take the cover-up seriously and your character will have the right relationship 
 
 ## What you are selling
 
-You keep what you find and sell it on a black market the Ministry doesn't know exists. This is not morally neutral — some of what you sell has a name and a history, and the person who buys it has reasons you may not want to know.
+Some of what you handle are dangerous biological anomalies. Some are more complicated than that: some of the things you've been contracted to neutralize are people, people who have found a way to exist in a world that doesn't know they exist. The firm keeps the [Anchor Ledger](The-Anchor-Ledger.md), a record of every one of those choices.
+
+And you keep what you find: monster parts, supernatural objects, things the Ministry says should be destroyed. You sell them instead, on a black market the Ministry doesn't know exists. This is called the Shadow Exchange, and it's the part that could get you killed. It is not morally neutral: some of what you sell has a name and a history, and the person who buys it has reasons you may not want to know.
 
 The campaign does not ask you to resolve whether this is wrong. It asks you to do it and notice what you feel.
 
