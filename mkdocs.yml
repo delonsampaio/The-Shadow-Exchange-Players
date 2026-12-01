@@ -34,6 +34,9 @@ theme:
     - toc.follow
     - toc.integrate
 
+hooks:
+  - hooks/sections.py
+
 extra_javascript:
   - javascripts/home-title.js
   - javascripts/toc-toggle.js
