@@ -62,7 +62,7 @@ Since Session 0, Home is campaign-first: the hero buttons (**Latest recap**, **T
 This site is **public** and is read by the players. **Publish only what the players' characters have actually seen or learned.** Before publishing any campaign content, run the **spoiler check in the GM's private notes** (`Wiki-Update-Protocol.md` in the private campaign repo). If you are unsure whether something is a secret, **leave it out** and ask the GM.
 
 ## Look and feel
-Dark "rain-slick night" theme (light mode = old paper), amber accent, Oswald headings, Lora for quotes. Styles live in `docs/stylesheets/extra.css`; two small scripts in `docs/javascripts/` make the top-bar title go Home and fold each page's sections in the PC menu (`hooks/sections.py` tells the menu which pages have sections; it runs on every build, CI included, with nothing to install); the Home page hero and cards are plain HTML/Markdown in `docs/index.md`.
+Dark "rain-slick night" theme (light mode = old paper), amber accent, Oswald headings, Lora for quotes. Styles live in `docs/stylesheets/extra.css`; two small scripts in `docs/javascripts/` make the top-bar title go Home and show each page's sections in the menu: the name opens a page, the arrow (PC) or ≡ button (phone) shows its sections without leaving the current page (`hooks/sections.py` writes every page's sections to `assets/sections.json`; it runs on every build, CI included, with nothing to install); the Home page hero and cards are plain HTML/Markdown in `docs/index.md`.
 
 ## Credit
 *Blades in the Dark* is by John Harper (One Seven Design), used under CC BY 3.0 — the credit is in the site footer (`copyright:` in `mkdocs.yml`). Keep it.

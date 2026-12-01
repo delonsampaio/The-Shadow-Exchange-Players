@@ -1,38 +1,131 @@
-// Left menu on a PC (see hooks/sections.py and the "Left menu" block in extra.css):
-// - every page that has sections shows a fold arrow, open page or not;
-// - the open page's sections start folded; clicking its name or arrow folds/unfolds them,
-//   and the reader's choice is remembered;
-// - clicking another page's arrow opens that page with its sections unfolded;
-//   on a phone it shows as a sections button that opens the page and keeps the menu open on its sections;
-// - inside the sections, each group with sub-sections has its own arrow, folded by default
-//   (the group you're scrolled into unfolds by itself, via CSS).
+// Menu sections (see hooks/sections.py, which writes assets/sections.json, and the menu
+// blocks in extra.css). The rule everywhere: the NAME opens the page; the ARROW (PC) or
+// the ≡ BUTTON (phone) shows that page's sections in the menu without leaving this page.
+// - PC, the page you're on: its sections start folded; name or arrow folds/unfolds them,
+//   and the reader's choice is remembered.
+// - PC, any other page: the arrow unfolds its sections right under it.
+// - Phone, any other page: ≡ slides in a panel with its sections (the theme's own ≡ does
+//   this for the page you're on).
+// - Groups with sub-sections (e.g. "The activities") fold behind their own arrow on a PC;
+//   the group you're scrolled into unfolds by itself (CSS).
 (function () {
   var KEY = "se-toc-open";
   function wantOpen() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
   function remember(open) { try { localStorage.setItem(KEY, open ? "1" : "0"); } catch (e) { /* private mode */ } }
-  function arrow(cls) { var s = document.createElement("span"); s.className = cls; s.setAttribute("aria-hidden", "true"); return s; }
+  function isPhone() { return window.matchMedia("(max-width: 76.2344em)").matches; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function arrow(cls) { var s = el("span", cls); s.setAttribute("aria-hidden", "true"); return s; }
 
   function siteBase() {
     var logo = document.querySelector("a.md-header__button.md-logo");
     return logo ? new URL(logo.href).pathname : "/";
   }
+  var sectionsPromise = null;
+  function sections() {
+    if (!sectionsPromise) {
+      sectionsPromise = fetch(siteBase() + "assets/sections.json")
+        .then(function (r) { return r.ok ? r.json() : {}; })
+        .catch(function () { return {}; });
+    }
+    return sectionsPromise;
+  }
+  function pageKey(a) {
+    var base = siteBase(), path = new URL(a.href).pathname;
+    return path.indexOf(base) === 0 ? (path.slice(base.length) || "./") : null;
+  }
 
-  function wireOtherPages() {
-    var withSections = window.SE_SECTIONS || [];
-    var base = siteBase();
-    document.querySelectorAll(".md-nav--primary li.md-nav__item:not(.md-nav__item--active) > a.md-nav__link").forEach(function (a) {
-      if (a.dataset.seArrow || a.closest(".md-nav--secondary") || new URL(a.href).hash) return;   // pages only, not a page's sections
-      var path = new URL(a.href).pathname;
-      if (path.indexOf(base) !== 0 || withSections.indexOf(path.slice(base.length) || "./") < 0) return;
-      a.dataset.seArrow = "1";
+  // A <ul> of section links for a page (nested lists for sub-sections).
+  function sectionList(items, pageHref) {
+    var ul = el("ul", "md-nav__list");
+    items.forEach(function (it) {
+      var li = el("li", "md-nav__item");
+      var a = el("a", "md-nav__link");
+      a.href = pageHref + "#" + it.id;
+      a.appendChild(el("span", "md-ellipsis", it.t));
+      li.appendChild(a);
+      if (it.c) {
+        var nav = el("nav", "md-nav");
+        nav.appendChild(sectionList(it.c, pageHref));
+        li.appendChild(nav);
+      }
+      ul.appendChild(li);
+    });
+    return ul;
+  }
+
+  // PC: fold groups that have sub-sections behind a small arrow.
+  function wireGroups(container) {
+    container.querySelectorAll("li.md-nav__item").forEach(function (li) {
+      var sub = li.querySelector(":scope > nav.md-nav");
+      var a = li.querySelector(":scope > a.md-nav__link");
+      if (!sub || !a || li.dataset.seSub) return;
+      li.dataset.seSub = "1";
+      li.classList.add("se-sub");
       a.classList.add("se-has-sections");
-      var s = arrow("se-toc-arrow");
-      s.title = "Open with its sections";
+      var s = arrow("se-sub-arrow");
       a.appendChild(s);
       s.addEventListener("click", function (e) {
         e.preventDefault(); e.stopPropagation();
-        if (isPhone()) { flagPhoneSections(); } else { remember(true); }
-        a.click();   // normal (instant) navigation to the page
+        li.classList.toggle("se-sub-open");
+      });
+    });
+  }
+
+  // PC: unfold another page's sections under its name.
+  function togglePeek(li, a, key) {
+    var peek = li.querySelector(":scope > nav.se-peek");
+    if (peek) { li.classList.toggle("se-peek-open"); return; }
+    sections().then(function (data) {
+      if (!data[key]) { a.click(); return; }   // no data: fall back to opening the page
+      peek = el("nav", "md-nav md-nav--secondary se-peek");
+      peek.appendChild(sectionList(data[key], a.href.split("#")[0]));
+      li.appendChild(peek);
+      wireGroups(peek);
+      li.classList.add("se-peek-open");
+    });
+  }
+
+  // Phone: slide in a panel with another page's sections, like the theme's own panels.
+  var panelCount = 0;
+  function openPanel(li, a, key) {
+    var toggle = li.querySelector(":scope > input.se-panel-toggle");
+    if (toggle) { toggle.checked = true; toggle.dispatchEvent(new Event("change")); return; }
+    sections().then(function (data) {
+      if (!data[key]) { a.click(); return; }
+      var id = "__se_panel_" + (++panelCount);
+      toggle = el("input", "md-nav__toggle md-toggle se-panel-toggle");
+      toggle.type = "checkbox"; toggle.id = id;
+      var nav = el("nav", "md-nav se-panel");
+      nav.setAttribute("data-md-level", "2");
+      var title = el("label", "md-nav__title");
+      title.setAttribute("for", id);
+      title.appendChild(el("span", "md-nav__icon md-icon"));
+      title.appendChild(document.createTextNode(" " + a.textContent.trim()));
+      nav.appendChild(title);
+      nav.appendChild(sectionList(data[key], a.href.split("#")[0]));
+      li.classList.add("md-nav__item--nested");
+      li.insertBefore(toggle, a);
+      li.appendChild(nav);
+      void nav.offsetWidth;   // let the panel render once, so it slides in
+      toggle.checked = true; toggle.dispatchEvent(new Event("change"));
+    });
+  }
+
+  function wireOtherPages() {
+    var withSections = window.SE_SECTIONS || [];
+    document.querySelectorAll(".md-nav--primary li.md-nav__item:not(.md-nav__item--active) > a.md-nav__link").forEach(function (a) {
+      if (a.dataset.seArrow || a.closest(".md-nav--secondary") || new URL(a.href).hash) return;   // pages only
+      var key = pageKey(a);
+      if (!key || withSections.indexOf(key) < 0) return;
+      a.dataset.seArrow = "1";
+      a.classList.add("se-has-sections");
+      var s = arrow("se-toc-arrow");
+      s.title = "Show its sections";
+      a.appendChild(s);
+      var li = a.parentElement;
+      s.addEventListener("click", function (e) {
+        e.preventDefault(); e.stopPropagation();
+        if (isPhone()) openPanel(li, a, key); else togglePeek(li, a, key);
       });
     });
   }
@@ -57,49 +150,10 @@
       var open = !item.classList.contains("se-toc-open");
       set(open); remember(open);
     });
-
-    // Groups inside the sections (e.g. "The activities" in the Downtime Guide).
-    toc.querySelectorAll("li.md-nav__item").forEach(function (li) {
-      var sub = li.querySelector(":scope > nav.md-nav");
-      var a = li.querySelector(":scope > a.md-nav__link");
-      if (!sub || !a || li.dataset.seSub) return;
-      li.dataset.seSub = "1";
-      li.classList.add("se-sub");
-      a.classList.add("se-has-sections");
-      var s = arrow("se-sub-arrow");
-      a.appendChild(s);
-      s.addEventListener("click", function (e) {
-        e.preventDefault(); e.stopPropagation();
-        li.classList.toggle("se-sub-open");
-      });
-    });
+    wireGroups(toc);
   }
 
-  // Phone: the sections button opens the page and keeps the menu open on its sections.
-  var PHONE_KEY = "se-phone-sections";
-  function isPhone() { return window.matchMedia("(max-width: 76.2344em)").matches; }
-  function flagPhoneSections() { try { sessionStorage.setItem(PHONE_KEY, "1"); } catch (e) { /* private mode */ } }
-  function reopenOnPhone() {
-    var flagged = false;
-    try { flagged = sessionStorage.getItem(PHONE_KEY) === "1"; sessionStorage.removeItem(PHONE_KEY); } catch (e) { /* private mode */ }
-    if (!flagged || !isPhone()) return;
-    // The theme may close the menu again while it finishes the page change (later on slow
-    // phones), so keep it open for ~1.5 s, and stop as soon as the reader touches anything.
-    var tries = 0, stopped = false;
-    function stop() { stopped = true; }
-    document.addEventListener("pointerdown", stop, { once: true, capture: true });
-    (function hold() {
-      if (stopped) return;
-      ["__drawer", "__toc"].forEach(function (id) {
-        var t = document.getElementById(id);
-        if (t && !t.checked) { t.checked = true; t.dispatchEvent(new Event("change")); }
-      });
-      if (++tries < 15) setTimeout(hold, 100);
-      else document.removeEventListener("pointerdown", stop, { capture: true });
-    })();
-  }
-
-  function wire() { wireOpenPage(); wireOtherPages(); reopenOnPhone(); }
+  function wire() { wireOpenPage(); wireOtherPages(); }
   if (typeof document$ !== "undefined") { document$.subscribe(wire); }
   else { document.addEventListener("DOMContentLoaded", wire); }
 })();
