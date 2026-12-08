@@ -1,6 +1,6 @@
 # The Downtime Phase
 
-After every score, you enter Downtime. This is where characters breathe, recover, and pursue what matters to them outside the job. Don't skip it — it's half the game.
+After every score, you enter Downtime. This is where characters rest, recover, and pursue what matters to them outside the job. Don't skip it — it's half the game.
 
 ---
 
@@ -67,4 +67,4 @@ After every score the GM rolls one Entanglement — an unwanted consequence from
 
 ## A note on Vice
 
-Your character's Vice is not a character flaw to be optimized away. It is the thing your character reaches for when the work gets to be too much. Play the Vice scene. Give it texture. The campaign earns its weight in those scenes as much as in the scores.
+Your character's Vice is not a character flaw to be optimized away. It is the thing your character reaches for when the work gets to be too much. Play the Vice scene and add a detail or two. Those scenes matter as much as the jobs.

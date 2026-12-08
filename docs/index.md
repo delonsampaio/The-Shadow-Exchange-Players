@@ -12,7 +12,7 @@ title: The Shadow Exchange
 
 # The Shadow Exchange
 
-<p class="hero__tag">Quiet dread. Moral weight. A cat who is always asleep on the evidence.</p>
+<p class="hero__tag">Strange jobs. Hard choices. A cat who is always asleep on the evidence.</p>
 
 [Latest recap :material-arrow-right:](Session-00-Recap.md){ .md-button .md-button--primary }
 [The Crew](The-Crew.md){ .md-button }
@@ -43,15 +43,15 @@ title: The Shadow Exchange
 
 </div>
 
-> *"The world is exactly as it appears — if you're not looking closely. Governments function. Cities run. People go to work. And somewhere in the gap between a gas leak and a missing person report, something inhuman gets quietly erased from the record.*
+> *"The world looks normal if you don't look closely. The government works, the city runs, people go to work. And now and then, something that isn't human is quietly removed from the records.*
 >
-> *That's the job. You are a small, underfunded monster-hunting firm. You take government contracts, you clean up the messes, and you make sure nobody sees what you saw. The Ministry calls you pest control. You let them.*
+> *That's the job. You run a small, broke monster-hunting firm. You take government contracts, clean up the messes and make sure nobody else sees what you saw. The Ministry calls you pest control. You let them.*
 >
-> *But you also keep what you find. Monster parts, supernatural items, things the Ministry says should be destroyed — you sell them instead, to a market the Ministry doesn't know exists. You are not the heroes the official story describes. You're something more interesting.*
+> *You also keep some of what you find: monster parts and strange objects the Ministry says to destroy. You sell them to a market the Ministry doesn't know about. You aren't the heroes of the official story. You're something more interesting.*
 >
 > *Welcome to The Shadow Exchange."*
 
-*More on the table's register in [What Kind of Game](What-Kind-of-Game.md).*
+*More on the feel of the game in [What Kind of Game](What-Kind-of-Game.md).*
 
 ---
 

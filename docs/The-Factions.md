@@ -7,7 +7,7 @@
 ---
 
 ## The Ministry { #the-ministry }
-**Tier V.** Your license-holder. Bureaucratic, efficient, and very good at not asking where things come from. Your supervisor on paper is Director Vance; he has never visited the building. He believes in procedure. He is not your friend. He is not your enemy. He is a process.
+**Tier V.** Your license-holder. Bureaucratic, efficient, and very good at not asking where things come from. Your supervisor on paper is Director Vance; he has never visited the building. He cares about procedure. He isn't your friend or your enemy.
 
 *Who you know there:* [Greta Fenn](Known-Contacts.md), Field Compliance, who returns every incident form you send her, annotated.
 

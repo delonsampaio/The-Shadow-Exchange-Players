@@ -45,7 +45,7 @@ Your playbook is your class. It gives you starting action dots, a list of specia
 ## Step 2 — Name, look, heritage, background, vice
 
 - **Name & alias** — what you're called, and what you call yourself on the job.
-- **Look** — three details. Reach for weather, posture, and a tell. ("Damp wool coat. Stooped. Never makes eye contact when answering directly.") Less is more.
+- **Look** — three things people would notice, such as clothes, how you stand and a habit. ("Old wool coat. Slouches. Never looks you in the eye when answering.") Less is more.
 - **Heritage** — where you're from. The campaign is set in **Brackwater** in the present day, but your character can come from anywhere. Pick a place that grounds your character. *(Ignore the heritage list printed on the official sheet — it's for a different city.)*
 - **Background** — what you did before you found out monsters were real. Pick one of the standard backgrounds (*Academic, Labor, Law, Trade, Military, Noble, Underworld*) and write a one-line specific job. Not "law enforcement" — "forensic accountant for a firm that handled industrial insurance claims."
 - **Vice & Purveyor** — what unhealthy thing you indulge to clear Stress, and the specific person or place who supplies it. Pick a vice you find interesting to *play*, not just one that sounds cool. You'll be returning to this every downtime. Options: *Faith, Gambling, Luxury, Obligation, Pleasure, Stupor, Weird.*
@@ -111,7 +111,7 @@ This is a *Shadow Exchange* requirement, not standard Blades.
 
 > **Answer this:** *What object did you carry into this life that you should have left behind?*
 
-One sentence. Something concrete and specific — a pocket watch, a photograph, a piece of clothing, a journal in a language you don't speak. Something with weight from someone's life.
+One sentence. Something concrete and specific — a pocket watch, a photograph, a piece of clothing, a journal in a language you don't speak. Something that mattered to someone.
 
 Bring the object, where it came from, and why you should have left it behind — one sentence. The GM will quietly do something with it as the campaign goes on.
 
@@ -125,7 +125,7 @@ Pick one and answer it in one sentence. Send it with your sheet.
 - *Why is your character stepping into (or staying in) this work?*
 - *What does your character want, in plain language, that this work might give them?*
 
-Your answer becomes part of how the GM weights what happens to your character specifically.
+The GM uses your answer to shape what happens to your character.
 
 ---
 
@@ -149,4 +149,4 @@ When Steps 1–8 are done, copy this, fill in the blanks and send it to the GM. 
 
 ---
 
-**Play to make the story interesting, not to win.** The system rewards taking damage, trauma and complicated moral hits; your character's worst moments are where the campaign earns its weight.
+**Play to make the story interesting, not to win.** The system rewards taking damage, trauma and complicated moral hits; your character's worst moments make the best parts of the story.

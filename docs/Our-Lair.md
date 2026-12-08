@@ -16,11 +16,11 @@ A narrow three-story brick building sandwiched between two glass-and-steel skysc
 
 ![The front shop: the old teller counter, the shelves, and Zoltar's booth at the back](assets/lair-front-shop.jpg){ .figure }
 
-To any passerby: a struggling bookstore. Old parchment, vanilla, floor wax. A rotary phone. A half-knitted sweater on the reading chair. A sleeping cat on a 1962 mail-order catalog that has no business being there. The books are organized by a system only the crew understands.
+From outside it looks like a struggling bookstore. Inside it smells of old paper, vanilla and floor wax. There's a rotary phone, a half-knitted sweater on the reading chair, and a cat asleep on a 1962 mail-order catalog that has no business being there. The books are organized by a system only the crew understands.
 
 In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The machine has been unplugged at the wall for decades, and it should have no cards left. At closing on Session 0, it gave you one anyway ([every card so far](Around-the-Shop.md#zoltars-cards)).
 
-You push coins into the slot in a specific sequence — **a quarter, a dime, then a Canadian penny** (keep a stash; they stopped making them) — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with the heavy pneumatic hiss of a train door.
+You push coins into the slot in a specific sequence — **a quarter, a dime, then a Canadian penny** (keep a stash; they stopped making them) — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with a loud hiss, like a train door.
 
 **The Workshop** *(new since Session 0)* — a proper bench in the back room for long projects, so you can work on them without leaving the building. Anything you build there comes out one step better.
 
@@ -28,7 +28,7 @@ You push coins into the slot in a specific sequence — **a quarter, a dime, the
 
 ![The Containment Suite: the iron stair, the cold drawers, the Post-Op Table and the vault door](assets/lair-containment-suite.jpg){ .figure }
 
-Eleven iron steps down. The pneumatic door seals behind you. Vanilla and old parchment, replaced by something colder — a chemical tang, the sort of clean you only smell in dental offices and morgues. Fluorescent panels click on overhead, one by one.
+Eleven iron steps lead down, and the door seals behind you. The smell of vanilla and old paper stops. Down here it smells cold and chemical, like a dentist's office or a morgue. The ceiling lights click on one at a time.
 
 **The Post-Op Table** — zinc-topped, surgical-grade, leather straps bolted to the corners. The zinc is scratched in patterns that suggest something was very interested in getting up. The straps have stains that didn't quite come out. This is where you open things, examine them, or coax them into giving up what's inside.
 
@@ -40,7 +40,7 @@ Eleven iron steps down. The pneumatic door seals behind you. Vanilla and old par
 
 **Lead-Lined Vault** — set into the brick, heavy as a small car, a row of small mirrors sunk flush into the front face. When it's closed and sealed, what's inside goes quiet — stops humming, stops calling, stops appearing on any scanner. You have tested this. Ministry vehicles drive past. They find nothing. The mirrors are not for looking at.
 
-The Suite smells different from the rest of the shop. Colder. Metallic. You have learned not to comment on it.
+The Suite smells colder than the rest of the shop, a bit like metal. You have learned not to mention it.
 
 **The Trophy Wall** — a corkboard on the back wall, pinned with polaroids. Each one annotated in red marker: a date, a name, a cause of death that is not the cause of death the Ministry filed. Every hunt that has happened in this building's life is on that wall. The earliest photograph is older than one of you. None of you put it there.
 
