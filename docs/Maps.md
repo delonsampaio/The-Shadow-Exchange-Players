@@ -8,4 +8,4 @@ The city as the crew knows it: five districts on a soggy river delta. The shop i
 
 [![Brackwater: tap for full size](assets/map-city.jpg){ .figure }](assets/map-city.jpg)
 
-*Tap the map to open it full size, then pinch to zoom. Last updated after Session 0.*
+*Tap the map to open it full size, then pinch to zoom. Last updated after Session 1.*
