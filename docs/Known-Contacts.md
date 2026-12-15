@@ -43,7 +43,7 @@ The Ministry's field liaison on your contract. He met you at the stage door afte
 
 ![Merton](assets/wiki-merton-human.jpg){ .portrait }
 
-The night watchman at the Fairground Grand Theater, and a Barghest. You brought him through the worst of his night and told him his collar could be mended. It went to the Ministry instead. You don't expect to see him again.
+The night watchman at the Fairground Grand Theater, and a Barghest. You brought him through the worst of his night and told him his collar could be mended. It went to the Ministry instead, and without it he won't last the night. You don't expect to see him again.
 
 ---
 

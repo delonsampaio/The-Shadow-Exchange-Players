@@ -32,11 +32,11 @@ title: The Shadow Exchange
 
 - :material-map-marker-path:{ .lg } **Where we left off**
 
-    Gerald is yours now, hands and all. Merton believes his collar is being mended. The firm has 2 Rep and 3 Coin, a rival firm that dislikes you, and a Ministry liaison who says he'll be in touch.
+    Gerald is yours now, hands and all. Merton thought his collar was going to be mended; it went to the Ministry instead. The firm has 2 Rep and 3 Coin, a rival firm that dislikes you, and a Ministry liaison who says he'll be in touch.
 
 - :material-help-circle:{ .lg } **What we're wondering**
 
-    - Does Merton know what you did?
+    - Was handing Merton in the right call?
     - Who was the woman at the stage-door window?
     - Is there a second creature near the theater?
     - What do Harrow & Sons really want?

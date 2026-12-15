@@ -9,11 +9,13 @@
 ---
 
 ## Barghest { #barghest }
+![A Barghest, as Merton looked in the pump room](assets/creatures/barghest.jpg){ .portrait }
+
 **On the Trophy Wall.** Session 1, the Fairground Grand Theater.
 - **What we think it is:** a creature that lives as a man (Merton, the night watchman) and is held human by an old leather collar.
 - **The signs:** a failing collar, a Surge near midnight, scratches around an iron ring in the pump room, the smell of leather from the lockers.
 - **What worked / what didn't:** soothing him worked; so did Gerald taking his hand. Darts bought time and cost harm; the fiddle bought time and cost harm too.
-- **How it ended:** soothed, not beaten. The collar and his file went to the Ministry, and he believes it is being mended.
+- **How it ended:** soothed, not beaten. You told him his collar could be mended, and it went to the Ministry with his file instead. Without it he won't last the night.
 
 ## Bee swarms { #bee-swarms }
 **On the Trophy Wall.** The newest polaroid on the board is Johnny's: an unreasonably large swarm of bees in the middle of the city, three weeks before Session 0.
