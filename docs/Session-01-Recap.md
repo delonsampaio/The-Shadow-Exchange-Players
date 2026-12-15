@@ -14,7 +14,7 @@ title: "Session 1 — The Standard Job"
 
 A Ministry envelope arrives with a contract card: **pest control authorized**. One bulldog named Gerald, hands present, payout minimal. You go in as Bug'n You Pest Control, with the van backed into the alley behind the Fairground Grand Theater. Owen is wearing an old name tag that reads Bam Kestrol. Thatch gets the stage-door lock open, and the three of you go in.
 
-In the auditorium, Johnny deals with Bernard, the janitor, and sends him off with a story about a coyote loose in the building. Down in the basement you find Gerald: a fawn bulldog with two human hands where his front paws should be. Owen wins him over with a dog treat. In Locker 7 is a leather dog collar. Thatch takes it, and then Merton appears: the theater's night watchman. He is also a Barghest, and the collar is what keeps him a man.
+The order names the dog, but the dog turns out not to be the problem. In the auditorium, Johnny deals with Bernard, the janitor, and sends him off with a story about a coyote loose in the building. Down in the basement you find Gerald: a fawn bulldog with two human hands where his front paws should be. Owen wins him over with a dog treat. In Locker 7 is a leather dog collar. Thatch takes it, and then Merton appears: the theater's night watchman. He is also a Barghest, and the collar is what keeps him a man.
 
 The collar is failing, and the Surge comes. Thatch offers to sit with Merton and gives the collar back. Owen empties the dart gun and pays for it in harm. Thatch picks up his fiddle and plays, and takes harm for it. Johnny brings Gerald in, and Gerald takes Merton's hand, which ends the Surge. Merton ends the night soothed, mostly dog, sitting against the front of the stage with Gerald beside him.
 

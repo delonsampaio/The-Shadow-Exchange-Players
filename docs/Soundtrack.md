@@ -11,10 +11,10 @@ New tracks are added after each session.
 <div class="track"><img src="../assets/music/cover-theater-loop.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>The Fairground Grand</strong><br><audio controls preload="none" src="../assets/music/music-theater-loop.mp3"></audio></div></div>
 <div class="track"><img src="../assets/music/cover-s01-mertons-locker.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>The Locker</strong><br><audio controls preload="none" src="../assets/music/music-s01-mertons-locker.mp3"></audio></div></div>
 <div class="track"><img src="../assets/music/cover-s01-true-form-reveal.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>Night Shift</strong><br><audio controls preload="none" src="../assets/music/music-s01-true-form-reveal.mp3"></audio></div></div>
-<div class="track"><div class="track__nocover" aria-hidden="true"></div><div><strong>Lights Out</strong><br><audio controls preload="none" src="../assets/music/music-s01-merton-fight.mp3"></audio></div></div>
+<div class="track"><img src="../assets/music/cover-s01-merton-fight.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>Lights Out</strong><br><audio controls preload="none" src="../assets/music/music-s01-merton-fight.mp3"></audio></div></div>
 <div class="track"><img src="../assets/music/cover-aftermath.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>Afterwards</strong><br><audio controls preload="none" src="../assets/music/music-aftermath.mp3"></audio></div></div>
-<div class="track"><div class="track__nocover" aria-hidden="true"></div><div><strong>The Choice</strong><br><audio controls preload="none" src="../assets/music/music-s01-the-choice.mp3"></audio></div></div>
-<div class="track"><div class="track__nocover" aria-hidden="true"></div><div><strong>The Stage Door</strong><br><audio controls preload="none" src="../assets/music/music-s01-elias-thorne.mp3"></audio></div></div>
+<div class="track"><img src="../assets/music/cover-s01-the-choice.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>The Choice</strong><br><audio controls preload="none" src="../assets/music/music-s01-the-choice.mp3"></audio></div></div>
+<div class="track"><img src="../assets/music/cover-s01-elias-thorne.jpg" alt="" width="96" height="96" loading="lazy"><div><strong>The Stage Door</strong><br><audio controls preload="none" src="../assets/music/music-s01-elias-thorne.mp3"></audio></div></div>
 
 ## Session 0 — The Bookshop Existed Before You Did
 
