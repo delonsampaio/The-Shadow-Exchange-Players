@@ -18,9 +18,9 @@
 People who live in both the human world and something older. They aren't all one group, and they aren't always a threat. Some of them are your best sources, and some of them are on your job roster. The paperwork doesn't tell the two apart, but you have to.
 
 ## Harrow & Sons { #harrow-and-sons }
-**Tier I.** A rival firm in the same trade. They asked after your licence, by name and politely. You showed it and stood up to them, and they liked that about as well as you'd expect.
+**Tier I.** A rival firm in the same trade. They asked after your licence, by name and politely. You showed it, and that ended it.
 
-*Where you stand:* they like you less than they used to.
+*Where you stand:* the same as before.
 
 <!-- New faction, when the crew first runs into it (only what the crew has learned):
 ## Name { #slug }

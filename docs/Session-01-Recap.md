@@ -20,7 +20,7 @@ The collar is failing, and the Surge comes. Thatch offers to sit with Merton and
 
 Then the choice. You tell Merton you know where his collar can be mended. You hand the collar and his file to the Ministry instead, for four Coin. You keep Gerald. At the stage door, a Ministry liaison named **Elias Thorne** arrives, warm and neatly pressed, with a clipboard he never looks at. Through the little window, a woman with a courier bag looks in, stops for a second, and hurries off. Nobody follows.
 
-Back at the shop, Owen heals, Thatch heals and plays with his band, and Johnny goes to a networking event and lets the Heat cool. **Greta Fenn** finally comes in person, shaking rain off a clipboard, and looks at Gerald's hands for a long time. She needs a different form. Harrow & Sons have asked after your licence. You show it, and you stand up to them. Zoltar's card drops, and Consequence sleeps through it.
+Back at the shop, Owen heals, Thatch heals and plays with his band, and Johnny goes to a networking event and lets the Heat cool. **Greta Fenn** finally comes in person, shaking rain off a clipboard, and looks at Gerald's hands for a long time. She needs a different form. Harrow & Sons have asked after your licence. You show it, and that's the end of it. Zoltar's card drops, and Consequence sleeps through it.
 
 ---
 
@@ -28,7 +28,7 @@ Back at the shop, Owen heals, Thatch heals and plays with his band, and Johnny g
 
 - **Merton's collar:** you tell him it can be mended, then hand it and his file to the Ministry. Without it he won't last the night.
 - **Gerald:** you keep him. His hands came from the collar leaking Resonance.
-- **Harrow & Sons:** they ask after your licence, and you show it and stand up to them.
+- **Harrow & Sons:** they ask after your licence, and you show it. That ends it.
 - **Thatch's special ability** is now **Physicker** (a one-time swap, because you're new to the game).
 - **The polaroid:** you take one of Merton. **Barghests** are now on the Trophy Wall.
 

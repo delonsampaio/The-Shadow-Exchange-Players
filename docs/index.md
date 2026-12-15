@@ -33,7 +33,7 @@ title: The Shadow Exchange
 
 - :material-map-marker-path:{ .lg } **Where we left off**
 
-    Gerald is yours now, hands and all. Merton thought his collar was going to be mended; it went to the Ministry instead. The firm has 2 Rep and 3 Coin, a rival firm that dislikes you, and a Ministry liaison who says he'll be in touch.
+    Gerald is yours now, hands and all. Merton thought his collar was going to be mended; it went to the Ministry instead. The firm has 2 Rep and 3 Coin, a rival firm that asked to see your licence, and a Ministry liaison who says he'll be in touch.
 
 - :material-help-circle:{ .lg } **What we're wondering**
 
