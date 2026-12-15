@@ -38,7 +38,7 @@ title: The Shadow Exchange
 
     - Was handing Merton in the right call?
     - Who was the woman at the stage-door window?
-    - Is there a second creature near the theater?
+    - Is Merton the only creature near the theater?
     - What do Harrow & Sons really want?
 
 </div>

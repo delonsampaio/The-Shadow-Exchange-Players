@@ -54,7 +54,7 @@ Back at the shop, Owen heals, Thatch heals and plays with his band, and Johnny g
 - Was handing Merton in the right call, and what does the Ministry do with a collar like that?
 - What does the Ministry do with a dog that has human hands?
 - Who was the woman at the stage-door window, and what did she see?
-- Could there be a second creature near the theater?
+- The brief only mentioned the dog, and Thorne says creatures sometimes stay together. Is Merton the only one near the theater?
 - What do Harrow & Sons really want with your licence?
 
 ---
