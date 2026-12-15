@@ -27,7 +27,7 @@ Back at the shop, Owen heals, Thatch heals and plays with his band, and Johnny g
 ## Choices Made
 
 - **Merton's collar:** you told him it could be mended, then handed it and his file to the Ministry. Without it he won't last the night.
-- **Gerald:** you kept him. His hands came from the collar leaking into the basement where he slept, and they won't go away.
+- **Gerald:** you kept him. His hands came from the collar leaking into the basement where he slept.
 - **Harrow & Sons:** they asked after your licence, and you showed it and stood up to them.
 - **Thatch's special ability** is now **Physicker** (a one-time swap, because the players are new to the game).
 - **The polaroid:** you took one of Merton. **Barghests** are now on the Trophy Wall.
