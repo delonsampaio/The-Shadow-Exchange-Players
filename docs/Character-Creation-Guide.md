@@ -58,7 +58,7 @@ You have three **attributes** (Insight, Prowess, Resolve), each containing four 
 
 **How to place your 7 dots:**
 
-1. **Your playbook starts with 3 dots already filled in** (see the table below Step 1).
+1. **Your playbook starts with 3 dots already filled in** (see the list under the table in Step 1).
 2. **Add 4 more dots:** *one* in an action that reflects your **heritage**, *one* in an action that reflects your **background**, and *two* anywhere you like.
 3. **Maximum 2 dots in any single action** at the start.
 

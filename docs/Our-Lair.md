@@ -10,7 +10,7 @@
 
 ## The Building
 
-A narrow three-story brick building sandwiched between two glass-and-steel skyscrapers like a relic of a forgotten century. It used to be a savings bank. It shouldn't exist. The rent is paid through mechanisms none of you fully understand. It makes twenty dollars a day on purpose. That's the point.
+A narrow three-story brick building squeezed between two glass-and-steel skyscrapers. It looks much too old to still be here. It used to be a savings bank. Nobody remembers signing the lease, and you're fairly sure the Ministry pays the rent. It makes twenty dollars a day on purpose. That's the point.
 
 ### The Front Shop { #front-shop }
 
@@ -18,7 +18,7 @@ A narrow three-story brick building sandwiched between two glass-and-steel skysc
 
 From outside it looks like a struggling bookstore. Inside it smells of old paper, vanilla and floor wax. There's a rotary phone, a half-knitted sweater on the reading chair, and a cat asleep on a 1962 mail-order catalog that has no business being there. The books are organized by a system only the crew understands.
 
-In the back corner, near the Occult & Folklore section, behind a stack of moldering atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The machine has been unplugged at the wall for decades, and it should have no cards left. At closing on Session 0, it gave you one anyway ([every card so far](Around-the-Shop.md#zoltars-cards)).
+In the back corner, near the Occult & Folklore section, behind a stack of moldy atlases: an old **Zoltar machine** — a glass-fronted booth the size of a phone box, a robed automaton inside with a painted beard and brass hands. The machine has been unplugged at the wall for decades, and it should have no cards left. At closing on Session 0, it gave you one anyway ([every card so far](Around-the-Shop.md#zoltars-cards)).
 
 You push coins into the slot in a specific sequence — **a quarter, a dime, then a Canadian penny** (keep a stash; they stopped making them) — and Zoltar's glass eyes flicker once, green. His head turns one degree to the left. The wall behind him slides back with a loud hiss, like a train door.
 
@@ -38,7 +38,7 @@ Eleven iron steps lead down, and the door seals behind you. The smell of vanilla
 
 **Cold Storage Locker** — a bank of stainless steel drawers, each inscribed with silver runes. Pull one open and the cold air that spills out is sharp enough to fog. Things that should be spoiling don't. Months, sometimes, when the wall is sealed.
 
-**Lead-Lined Vault** — set into the brick, heavy as a small car, a row of small mirrors sunk flush into the front face. When it's closed and sealed, what's inside goes quiet — stops humming, stops calling, stops appearing on any scanner. You have tested this. Ministry vehicles drive past. They find nothing. The mirrors are not for looking at.
+**Lead-Lined Vault** — set into the brick, heavy as a small car, a row of small mirrors sunk flush into the front face. When it's closed and sealed, what's inside goes quiet — stops humming, stops calling, stops appearing on any scanner. You've tested it: Ministry vehicles drive past and find nothing. The mirrors are not for looking at.
 
 The Suite smells colder than the rest of the shop, a bit like metal. You have learned not to mention it.
 

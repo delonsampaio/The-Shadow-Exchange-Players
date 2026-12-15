@@ -47,16 +47,6 @@ The night watchman at the Fairground Grand Theater, and a Barghest. You brought 
 
 ---
 
-### Gerald
-
-![Gerald](assets/wiki-gerald.jpg){ .portrait }
-
-Councilman Pruitt's bulldog, with two human hands. He shakes hands with everyone and went home with you in the van, in the passenger seat, with the seat belt on. His hands came from Merton's collar leaking into the basement where he slept.
-
-*He is with the firm now.*
-
----
-
 ### Bernard
 
 ![Bernard](assets/wiki-bernard-janitor.jpg){ .portrait }

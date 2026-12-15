@@ -18,7 +18,7 @@
 - **How it ended:** soothed, not beaten. You told him his collar could be mended, and it went to the Ministry with his file instead. Without it he won't last the night.
 
 ## Bee swarms { #bee-swarms }
-**On the Trophy Wall.** The newest polaroid on the board is Johnny's: an unreasonably large swarm of bees in the middle of the city, three weeks before Session 0.
+**On the Trophy Wall.** Johnny's polaroid: an unreasonably large swarm of bees in the middle of the city, three weeks before Session 0.
 
 ## Ghosts { #ghosts }
 **On the Trophy Wall.** Past jobs, before the campaign began.

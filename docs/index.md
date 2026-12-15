@@ -16,6 +16,7 @@ title: The Shadow Exchange
 
 [Latest recap :material-arrow-right:](Session-01-Recap.md){ .md-button .md-button--primary }
 [The Crew](The-Crew.md){ .md-button }
+[Quick Start](Quick-Start.md){ .md-button }
 
 </div>
 </div>
@@ -60,9 +61,10 @@ title: The Shadow Exchange
 <div class="grid cards" markdown>
 
 - :material-contacts:{ .lg } **[Known Contacts](Known-Contacts.md)** — everyone the firm has met and deals with.
-- :material-cat:{ .lg } **[Around the Shop](Around-the-Shop.md)** — Consequence, Zoltar, and every card he has dropped.
+- :material-cat:{ .lg } **[Around the Shop](Around-the-Shop.md)** — Consequence, Zoltar, Gerald, and every card Zoltar has dropped.
 - :material-home-city:{ .lg } **[Our Lair](Our-Lair.md)** — the bookshop, the building, and what your characters already know.
 - :material-notebook:{ .lg } **[The Hunter's Journal](The-Hunters-Journal.md)** — everything the firm has hunted, and what worked.
+- :material-anchor:{ .lg } **[The Anchor Ledger](The-Anchor-Ledger.md)** — every Anchor the firm has handled, and what it chose.
 - :material-safe:{ .lg } **[The Vault](The-Vault.md)** — Coin, and what's in the cold drawers and the vault.
 - :material-domain:{ .lg } **[The Factions](The-Factions.md)** — the Ministry, Apex Aegis, the Twice-Born, and whoever you meet next.
 - :material-map:{ .lg } **[Maps](Maps.md)** — Brackwater, and the places you've been.

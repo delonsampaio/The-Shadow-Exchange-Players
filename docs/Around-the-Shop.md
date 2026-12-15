@@ -2,7 +2,7 @@
 
 *Who else lives at Curios & Chronicles. People outside the shop are on [Known Contacts](Known-Contacts.md); the building itself is on [Our Lair](Our-Lair.md).*
 
-**Jump to:** [Consequence](#consequence) · [Zoltar](#zoltar) · [Zoltar's cards](#zoltars-cards)
+**Jump to:** [Consequence](#consequence) · [Zoltar](#zoltar) · [Zoltar's cards](#zoltars-cards) · [Gerald](#gerald)
 
 ---
 
@@ -28,3 +28,13 @@ The fortune machine in the back corner, by Occult & Folklore: a robed automaton 
 
 - **Session 1:** *"A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS."*
 - **Session 0:** *"YOU WILL SOON RECEIVE AN ENVELOPE. IT WILL NOT BE GOOD NEWS. IT WILL BE DAMP."*
+
+---
+
+## Gerald { #gerald }
+
+![Gerald](assets/wiki-gerald.jpg){ .portrait }
+
+A local councilman's bulldog, with two human hands where his front paws should be. He shakes hands with everyone and rode home with you in the van, in the passenger seat, with the seat belt on. His hands came from Merton's collar leaking Resonance. He is the firm's cohort now, and Owen's hound.
+
+*He wears boots and a dog jacket on jobs, so his hands stay out of sight.*

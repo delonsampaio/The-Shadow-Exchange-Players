@@ -41,7 +41,7 @@ Each of you has a Friend and a Rival, and they will turn up in the story. *(Peop
 ## The firm { #the-firm }
 
 - **Reputation:** Ambitious.
-- **Tier 0**, a weak hold, and no Coin. Every job changes that.
+- **Tier 0**, a weak hold, 2 Rep and 3 Coin ([The Vault](The-Vault.md)). Every job changes that.
 - **Hunting ground:** Old City. The firm's favorite kind of job is an **Extraction**: getting an Anchor, a Relic or a Biological out. On an Extraction in Old City you get **+1d** to gather information on the target, and a free extra downtime activity toward it.
 - **District the firm would rather avoid:** the Overhang. The streets are packed and quiet, and the neighbors notice everything. You'll take a job there when you have to; you just won't enjoy it.
 
@@ -49,11 +49,14 @@ Each of you has a Friend and a Rival, and they will turn up in the story. *(Peop
 - **Double Bookkeeping:** when you finish a Ministry job, roll **Sway** to fudge the paperwork and keep one minor Biological, Relic or Anchor item off the books.
 - **Pack Rats:** your lair is full of things you've collected. When you roll to get hold of something you need (an Acquire Asset roll), you get an extra die.
 
+### Cohort
+- **[Gerald](Around-the-Shop.md#gerald):** a bulldog with human hands, kept by the firm in Session 1. He goes where Owen goes.
+
 ### Upgrades
 - **Training (Playbook):** when you spend downtime training your playbook track, you mark an extra XP.
 - **Workshop:** a proper bench in the back room for long projects, and anything you build there comes out one step better.
 
 ### The Trophy Wall
-**+1 die** when you Study a kind of monster that's already on the wall: **bee swarms** (Johnny's polaroid, the newest: an unreasonably large swarm in the middle of the city, three weeks ago), **ghosts** and **the Jersey Devil**.
+**+1 die** when you Study a kind of monster that's already on the wall: **bee swarms** (Johnny's polaroid: an unreasonably large swarm in the middle of the city, three weeks before Session 0), **ghosts**, **the Jersey Devil** and **Barghests** (Merton's polaroid, the newest, from the Fairground Grand).
 
 **Past jobs:** ghosts, the Jersey Devil, and a doppelganger, the firm's hardest job so far.

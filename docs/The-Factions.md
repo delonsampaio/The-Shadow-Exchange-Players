@@ -9,13 +9,13 @@
 ## The Ministry { #the-ministry }
 **Tier V.** Your license-holder. Bureaucratic, efficient, and very good at not asking where things come from. Your supervisor on paper is Director Vance; he has never visited the building. He cares about procedure. He isn't your friend or your enemy.
 
-*Who you know there:* [Greta Fenn](Known-Contacts.md), Field Compliance, who returns every incident form you send her, annotated.
+*Who you know there:* [Greta Fenn](Known-Contacts.md#greta-fenn), Field Compliance, who used to return your incident forms annotated and now comes to the shop in person, and [Elias Thorne](Known-Contacts.md#elias-thorne), your field liaison.
 
 ## Apex Aegis { #apex-aegis }
-**Tier IV.** A private firm that treats the supernatural as a resource extraction opportunity. Better equipment than you. Worse ethics. They are systematically acquiring or starving out every small licensed firm in the city. They have not approached you yet. When they do, it will not be a casual conversation.
+**Tier IV.** A rich private firm that treats the supernatural like a mine. They have better gear than you and worse ethics, and they are buying up or starving out every small licensed firm in the city. They haven't come to talk to you yet.
 
 ## The Twice-Born { #the-twice-born }
-People, for lack of a better word, who exist in both the human world and something older. Not a monolith. Not a threat, necessarily. Some of them are your best sources. Some of them are on your job roster. The distinction matters to you even when the paperwork doesn't make one.
+People who live in both the human world and something older. They aren't all one group, and they aren't always a threat. Some of them are your best sources, and some of them are on your job roster. The paperwork doesn't tell the two apart, but you have to.
 
 ## Harrow & Sons { #harrow-and-sons }
 **Tier I.** A rival firm in the same trade. They asked after your licence, by name and politely. You showed it and stood up to them, and they liked that about as well as you'd expect.

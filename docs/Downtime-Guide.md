@@ -45,7 +45,7 @@ The crew generates Heat from how visible their operations are. Roll to lower the
 *Worth doing when Heat is climbing. At high Heat, the Entanglement table starts producing real problems.*
 
 ### Train
-Mark 1 XP in one attribute (Insight, Prowess or Resolve) or your playbook track. Describe briefly what your character was doing between sessions to develop it.
+Mark 1 XP in one attribute (Insight, Prowess or Resolve) or your playbook track (2 XP on your playbook track, with the firm's Training upgrade). Describe briefly what your character was doing between sessions to develop it.
 
 ---
 
@@ -55,7 +55,7 @@ Mark 1 XP in one attribute (Insight, Prowess or Resolve) or your playbook track.
 
 **Crew XP.** At the end of each session, the GM reviews four XP triggers with the crew and marks XP for any that occurred. When the crew's track fills (8 XP), they advance — taking a new special ability or two crew upgrade boxes.
 
-The crew's specific trigger for *The Shadow Exchange*: **completing a score that holds the cover-up together, or taking meaningful action to protect a Twice-Born from extraction or exposure.**
+The crew's specific trigger for *The Shadow Exchange*: **doing what this firm is for: an Anchor, Relic or Biological job (protecting a Twice-Born counts too).**
 
 ---
 
