@@ -26,4 +26,5 @@ The fortune machine in the back corner, by Occult & Folklore: a robed automaton 
 
 *Every card he has given the crew, newest first.*
 
+- **Session 1:** *"A KINDNESS DONE AT MIDNIGHT IS STILL A KINDNESS."*
 - **Session 0:** *"YOU WILL SOON RECEIVE AN ENVELOPE. IT WILL NOT BE GOOD NEWS. IT WILL BE DAMP."*

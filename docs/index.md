@@ -14,7 +14,7 @@ title: The Shadow Exchange
 
 <p class="hero__tag">Strange jobs. Hard choices. A cat who is always asleep on the evidence.</p>
 
-[Latest recap :material-arrow-right:](Session-00-Recap.md){ .md-button .md-button--primary }
+[Latest recap :material-arrow-right:](Session-01-Recap.md){ .md-button .md-button--primary }
 [The Crew](The-Crew.md){ .md-button }
 
 </div>
@@ -26,20 +26,20 @@ title: The Shadow Exchange
 
 - :material-book-open-page-variant:{ .lg } **Latest recap**
 
-    Three of you, one building, two years, and nobody remembers signing the lease.
+    A bulldog with human hands, a night watchman with a failing collar, and a kind lie you told while you handed his collar to the Ministry.
 
-    [Read Session 0 →](Session-00-Recap.md)
+    [Read Session 1 →](Session-01-Recap.md)
 
 - :material-map-marker-path:{ .lg } **Where we left off**
 
-    Curios & Chronicles is open for business: Ambitious, broke on purpose, and hunting in Old City. Rob Flavio is the 3 a.m. call, Consequence is asleep on the ledgers, and Zoltar has promised an envelope.
+    Gerald is yours now, hands and all. Merton believes his collar is being mended. The firm has 2 Rep and 3 Coin, a rival firm that dislikes you, and a Ministry liaison who says he'll be in touch.
 
 - :material-help-circle:{ .lg } **What we're wondering**
 
-    - Who actually signed the lease, and is the Ministry really paying the rent?
-    - Whose red handwriting is that in the Journal?
-    - Who is the man on the AM radio?
-    - What will be in the envelope?
+    - Does Merton know what you did?
+    - Who was the woman at the stage-door window?
+    - Is there a second creature near the theater?
+    - What do Harrow & Sons really want?
 
 </div>
 

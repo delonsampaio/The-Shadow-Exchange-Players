@@ -64,6 +64,7 @@ nav:
   - The Campaign:
       - Session Recaps:
           - Session-Recaps/index.md
+          - "Session 1 — The Standard Job": Session-01-Recap.md
           - "Session 0 — The Bookshop Existed Before You Did": Session-00-Recap.md
       - The Anchor Ledger: The-Anchor-Ledger.md
       - The Vault: The-Vault.md

@@ -6,7 +6,7 @@
 
 ## Coin
 
-**0 of 8.** The shop's old bank vault holds up to 8 Coin; a second Vault upgrade raises it to 16. Your own stash is on your sheet.
+**3 of 8.** The shop's old bank vault holds up to 8 Coin; a second Vault upgrade raises it to 16. Right now Owen and Johnny carry 1 each and 1 is in the vault. Each of you can carry up to 4. Your own stash is on your sheet.
 
 ## Cold Storage
 
@@ -23,7 +23,7 @@
 ## Notable items
 
 - **The Hunter's Journal:** on its reading stand in the Containment Suite. The crew's notes are on [The Hunter's Journal](The-Hunters-Journal.md).
-- **The Trophy Wall polaroids:** on the corkboard in the Containment Suite.
+- **The Trophy Wall polaroids:** on the corkboard in the Containment Suite. The newest is Merton's.
 
 ---
 

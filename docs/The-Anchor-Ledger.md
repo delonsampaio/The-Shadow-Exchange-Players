@@ -3,4 +3,7 @@
 Every Anchor the firm has handled: whose it was, where we found it, and what we chose to do with it. Newest first. *(Coin, Biologicals and Relics are on [The Vault](The-Vault.md).)*
 
 ## The Ledger
-*(No entries yet.)*
+
+| Date | Location | Anchor | Status |
+|---|---|---|---|
+| S1 | Fairground Grand Theater, Locker 7 | **Merton's leather dog collar:** the Barghest's own. You told him it could be mended, then handed it and his file to the Ministry. | Seized |
